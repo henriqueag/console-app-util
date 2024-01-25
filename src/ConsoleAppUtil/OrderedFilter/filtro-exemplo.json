@@ -1,0 +1,90 @@
+{
+    "operator": "And",
+    "order": 1,
+    "conditions": [
+        {
+            "operator": "Equal",
+            "property": "departamento",
+            "parameters": [
+                "departamento"
+            ],
+            "order": 2,
+            "conditions": []
+        },
+        {
+            "operator": "Equal",
+            "property": "id",
+            "parameters": [
+                "id"
+            ],
+            "order": 4,
+            "conditions": []
+        },
+        {
+            "operator": "Equal",
+            "property": "cargo",
+            "parameters": [
+                "cargo"
+            ],
+            "order": 9,
+            "conditions": []
+        },
+        {
+            "operator": "And",
+            "order": 8,
+            "conditions": [
+                {
+                    "operator": "Equal",
+                    "property": "telefone",
+                    "parameters": [
+                        "telefone"
+                    ],
+                    "order": 3,
+                    "conditions": []
+                },
+                {
+                    "operator": "Equal",
+                    "property": "nome",
+                    "parameters": [
+                        "nome"
+                    ],
+                    "order": 7,
+                    "conditions": []
+                },
+                {
+                    "operator": "Or",
+                    "order": 5,
+                    "conditions": [
+                        {
+                            "operator": "Equal",
+                            "property": "salario",
+                            "parameters": [
+                                "salario"
+                            ],
+                            "order": 6,
+                            "conditions": []
+                        },
+                        {
+                            "operator": "Equal",
+                            "property": "data_nasc",
+                            "parameters": [
+                                "data_nasc"
+                            ],
+                            "order": 10,
+                            "conditions": []
+                        },
+                        {
+                            "operator": "Equal",
+                            "property": "data_admissao",
+                            "parameters": [
+                                "data_admissao"
+                            ],
+                            "order": 11,
+                            "conditions": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
