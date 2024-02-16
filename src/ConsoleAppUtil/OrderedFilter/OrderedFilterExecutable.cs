@@ -1,4 +1,5 @@
-﻿using Mapster;
+﻿using System.Text.Json;
+using Mapster;
 using Microsoft.EntityFrameworkCore;
 
 namespace ConsoleAppUtil.OrderedFilter;
@@ -29,40 +30,68 @@ public class OrderedFilterExecutable : IExecutable
     
     public async Task ExecuteAsync()
     {
-        await _dbContext.Database.ExecuteSqlRawAsync("DELETE FROM Filters");
-        
-        _dbContext.Add(GetRootFilter(_businessObject));
-        await _dbContext.SaveChangesAsync();
-        
-        var rootFilter = await _dbContext.Filters
-            .Where(x => x.BusinessObjectId == _businessObject.Id)
-            .Include(x => x.Conditions)
-            .FirstOrDefaultAsync(x => x.ParentId == null)
-            ;
+        const string path = "C:\\Temp\\console-app-util\\src\\ConsoleAppUtil\\OrderedFilter\\filtro-exemplo.json";
+        var json = await File.ReadAllTextAsync(path);
+        var filterData = JsonSerializer.Deserialize<FilterResponse>(json)!;
 
-        Console.WriteLine($"1 - Recursivamente\n2 - Mapster");
-        Console.Write("Opção: ");
-        var opcao = int.Parse(Console.ReadLine());
+        var filter = BuildFilterRecursively(filterData, null, _businessObject.Id, 1);
+
+        Console.WriteLine(filter.ToJson());
         
-        switch (opcao)
+        // await _dbContext.Database.ExecuteSqlRawAsync("DELETE FROM Filters");
+        //
+        // _dbContext.Add(GetRootFilter(_businessObject));
+        // await _dbContext.SaveChangesAsync();
+        //
+        // var rootFilter = await _dbContext.Filters
+        //     .Where(x => x.BusinessObjectId == _businessObject.Id)
+        //     .Include(x => x.Conditions)
+        //     .FirstOrDefaultAsync(x => x.ParentId == null)
+        //     ;
+        //
+        // Console.WriteLine($"1 - Recursivamente\n2 - Mapster");
+        // Console.Write("Opção: ");
+        // var opcao = int.Parse(Console.ReadLine());
+        //
+        // switch (opcao)
+        // {
+        //     case 1:
+        //     {
+        //         var recursive = FilterResponse.Parse(rootFilter!).ToJson();
+        //         await File.WriteAllTextAsync("C:\\Temp\\console-app-util\\src\\ConsoleAppUtil\\OrderedFilter\\filtro-exemplo-test.json", recursive);
+        //     
+        //         Console.WriteLine("Arquivo escrito sem o uso da lib mapster\n");
+        //         break;
+        //     }
+        //     case 2:
+        //     {
+        //         var mapster = rootFilter.Adapt<FilterResponse>().ToJson();
+        //         await File.WriteAllTextAsync("C:\\Temp\\console-app-util\\src\\ConsoleAppUtil\\OrderedFilter\\filtro-exemplo-test.json", mapster);
+        //     
+        //         Console.WriteLine("Arquivo escrito com o uso da lib mapster\n");
+        //         break;
+        //     }
+        // }
+    }
+
+    private static Filter BuildFilterRecursively(FilterResponse filterData, Guid? parentId, Guid businessObjectId, int order)
+    {
+        var filter = new Filter
         {
-            case 1:
-            {
-                var recursive = FilterResponse.Parse(rootFilter!).ToJson();
-                await File.WriteAllTextAsync("C:\\Temp\\console-app-util\\src\\ConsoleAppUtil\\OrderedFilter\\filtro-exemplo-test.json", recursive);
-            
-                Console.WriteLine("Arquivo escrito sem o uso da lib mapster\n");
-                break;
-            }
-            case 2:
-            {
-                var mapster = rootFilter.Adapt<FilterResponse>().ToJson();
-                await File.WriteAllTextAsync("C:\\Temp\\console-app-util\\src\\ConsoleAppUtil\\OrderedFilter\\filtro-exemplo-test.json", mapster);
-            
-                Console.WriteLine("Arquivo escrito com o uso da lib mapster\n");
-                break;
-            }
-        }
+            Operator = filterData.Operator,
+            Property = filterData.Property,
+            Parameters = filterData.Parameters,
+            Order = order,
+            ParentId = parentId,
+            BusinessObjectId = businessObjectId
+        };
+
+        var childOrder = 1;
+        filter.Conditions = filterData.Conditions
+            .Select(node => BuildFilterRecursively(node, filter.Id, businessObjectId, order + childOrder++))
+            .ToList();
+
+        return filter;
     }
     
     private static Filter GetRootFilter(BusinessObject businessObject)

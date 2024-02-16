@@ -16,9 +16,6 @@ public class FilterResponse
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public IEnumerable<string>? Parameters { get; init; }
     
-    [JsonPropertyName("order")]
-    public int Order { get; init; }
-    
     [JsonPropertyName("conditions")]
     public List<FilterResponse> Conditions { get; init; } = [];
 
@@ -29,7 +26,6 @@ public class FilterResponse
             Operator = filter.Operator,
             Property = filter.Property,
             Parameters = filter.Parameters,
-            Order = filter.Order,
             Conditions = filter.Conditions
                 .OrderBy(GetOrderForSorting)
                 .ThenBy(f => f.Order)
@@ -53,7 +49,7 @@ public class Filter
     public Guid? ParentId { get; init; }
     public Filter Parent { get; init; }
     
-    public List<Filter> Conditions { get; init; } = [];
+    public List<Filter> Conditions { get; set; } = [];
     
     public Guid BusinessObjectId { get; set; }
     public BusinessObject BusinessObject { get; set; }
