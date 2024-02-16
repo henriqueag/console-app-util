@@ -1,4 +1,5 @@
-﻿using ConsoleAppUtil.OrderedFilter;
+﻿using ConsoleAppUtil.Expressions;
+using ConsoleAppUtil.OrderedFilter;
 using ConsoleAppUtil.Recursion;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -51,6 +52,7 @@ public static class Program
         return new ServiceCollection()
             .AddSingleton<IExecutable, RecursionExecutable>()
             .AddSingleton<IExecutable, OrderedFilterExecutable>()
+            .AddSingleton<IExecutable, ExpressionsExecutable>()
             .BuildServiceProvider();
     }
 }
