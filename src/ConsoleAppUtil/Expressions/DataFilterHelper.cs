@@ -151,7 +151,7 @@ public static class DataFilterHelper
             .Replace('_', '.')
             .Replace("%", ".*");
         
-        var isMatch = new Regex(replaced, RegexOptions.Singleline, TimeSpan.FromSeconds(1))
+        var isMatch = new Regex(replaced, RegexOptions.Singleline | RegexOptions.IgnoreCase, TimeSpan.FromSeconds(1))
             .IsMatch(toSearch);
 
         return isMatch;
