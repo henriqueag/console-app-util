@@ -1,8 +1,4 @@
-﻿using ConsoleAppUtil.OrderedFilter;
-using ConsoleAppUtil.Recursion;
-using ConsoleAppUtil.TaskWhenAll;
-using ConsoleAppUtil.Validation;
-using Microsoft.Extensions.DependencyInjection;
+﻿using Microsoft.Extensions.DependencyInjection;
 
 namespace ConsoleAppUtil;
 
@@ -51,10 +47,6 @@ public static class Program
     private static ServiceProvider ConfigureServices()
     {
         return new ServiceCollection()
-            .AddSingleton<IExecutable, RecursionExecutable>()
-            .AddSingleton<IExecutable, OrderedFilterExecutable>()
-            .AddSingleton<IExecutable, ValidationExecutable>()
-            .AddSingleton<IExecutable, TaskWaitAllExecutable>()
             .BuildServiceProvider();
     }
 }
