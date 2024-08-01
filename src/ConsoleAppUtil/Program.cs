@@ -1,4 +1,9 @@
-﻿using Microsoft.Extensions.DependencyInjection;
+﻿using ConsoleAppUtil.BusinessObject;
+using ConsoleAppUtil.InheritanceEfCore;
+using ConsoleAppUtil.PollyRetry;
+using Microsoft.Extensions.DependencyInjection;
+using Polly;
+using Polly.Extensions.Http;
 
 namespace ConsoleAppUtil;
 
@@ -46,7 +51,29 @@ public static class Program
 
     private static ServiceProvider ConfigureServices()
     {
-        return new ServiceCollection()
-            .BuildServiceProvider();
+        var services = new ServiceCollection();
+
+        services.AddHttpClient<IExecutable, PollyRetryExecutable>(nameof(PollyRetryExecutable))
+            .AddTransientHttpErrorPolicy(
+                configurePolicy =>
+                {
+                    configurePolicy.OrResult(response =>
+                    {
+                        Console.WriteLine("Nova tentativa {0} {1}", response.RequestMessage.Method, response.RequestMessage.RequestUri.AbsoluteUri);
+                        return !response.IsSuccessStatusCode;
+                    });
+                    return configurePolicy.WaitAndRetryAsync(5, retryAttempt =>
+                    {
+                        var timespan = TimeSpan.FromSeconds(Math.Pow(2, retryAttempt));
+                        Console.WriteLine("OnRetry, Attempt: {0}, TimeSpan: {1}", retryAttempt, timespan);
+                        
+                        return TimeSpan.Zero;
+                    });
+                });
+
+        services.AddTransient<IExecutable, InheritanceEfCoreExecutable>();
+        services.AddTransient<IExecutable, BusinessObjectExecutable>();
+        
+        return services.BuildServiceProvider();
     }
 }

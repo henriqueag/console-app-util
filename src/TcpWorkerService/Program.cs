@@ -9,7 +9,7 @@ builder.Services.AddSerilog((sp, logger)
 
 builder.Services
     .AddHostedService<TcpServer>()
-    .AddHostedService<TcpClientWorker>()
+    //.AddHostedService<TcpClientWorker>()
     ;
 
 var host = builder.Build();

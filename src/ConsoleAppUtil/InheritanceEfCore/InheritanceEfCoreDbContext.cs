@@ -21,7 +21,9 @@ public class InheritanceEfCoreDbContext(DbContextOptions options) : DbContext(op
         
         builder.HasKey(x => x.Id);
         
-        builder.HasDiscriminator(x => x.Type);
+        builder.HasDiscriminator(x => x.Type)
+            .HasValue<NativeConnector>(NativeConnector.ConnectorType)
+            .HasValue<JsonConnector>(JsonConnector.ConnectorType);
         
         return this;
     }
