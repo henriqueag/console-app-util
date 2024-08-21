@@ -1,79 +1,20 @@
-﻿using ConsoleAppUtil.BusinessObject;
+﻿using ConsoleAppUtil;
+using ConsoleAppUtil.Cryptography;
 using ConsoleAppUtil.InheritanceEfCore;
-using ConsoleAppUtil.PollyRetry;
-using Microsoft.Extensions.DependencyInjection;
-using Polly;
-using Polly.Extensions.Http;
+using Serilog;
 
-namespace ConsoleAppUtil;
+var builder = Host.CreateDefaultBuilder(args);
 
-public static class Program
+builder.ConfigureServices((ctx, services) =>
 {
-    private static IServiceProvider Services => ConfigureServices();
+    services.AddSerilog(logger => logger.ReadFrom.Configuration(ctx.Configuration));
+    
+    services
+        .AddKeyedSingleton<IExecutable, CryptographyExecutable>(Constants.ComponentName.Cryptography)
+        .AddKeyedSingleton<IExecutable, InheritanceEfCoreExecutable>(Constants.ComponentName.InheritanceEfCore);
 
-    public static void Main()
-    {
-        do
-        {
-            try
-            {
-                Console.WriteLine("\nSelecione uma opção:");
-                foreach (var item in Constants.Components)
-                {
-                    Console.WriteLine($"{item.Key} - {item.Value}");
-                }
-                Console.Write("\nOpção: ");
+    services.AddHostedService<OrchestratorBackgroundService>();
+});
 
-                var componentId = int.Parse(Console.ReadLine() ?? string.Empty);
-                var componentName = Constants.Components[componentId];
-
-                Console.WriteLine();
-
-                GetService<IEnumerable<IExecutable>>()
-                    .First(x => x.ComponentName == componentName)
-                    .ExecuteAsync()
-                    .GetAwaiter().GetResult();
-            }
-            catch (FormatException) 
-            {
-                Console.WriteLine("\nOpção inválida");
-                Console.WriteLine("Aperte qualquer tecla...\n");
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"\n{ex.Message}\n");
-            }
-        }
-        while (Console.ReadKey().Key != ConsoleKey.Escape);
-    }
-
-    private static T GetService<T>() where T : class => Services.GetRequiredService<T>();
-
-    private static ServiceProvider ConfigureServices()
-    {
-        var services = new ServiceCollection();
-
-        services.AddHttpClient<IExecutable, PollyRetryExecutable>(nameof(PollyRetryExecutable))
-            .AddTransientHttpErrorPolicy(
-                configurePolicy =>
-                {
-                    configurePolicy.OrResult(response =>
-                    {
-                        Console.WriteLine("Nova tentativa {0} {1}", response.RequestMessage.Method, response.RequestMessage.RequestUri.AbsoluteUri);
-                        return !response.IsSuccessStatusCode;
-                    });
-                    return configurePolicy.WaitAndRetryAsync(5, retryAttempt =>
-                    {
-                        var timespan = TimeSpan.FromSeconds(Math.Pow(2, retryAttempt));
-                        Console.WriteLine("OnRetry, Attempt: {0}, TimeSpan: {1}", retryAttempt, timespan);
-                        
-                        return TimeSpan.Zero;
-                    });
-                });
-
-        services.AddTransient<IExecutable, InheritanceEfCoreExecutable>();
-        services.AddTransient<IExecutable, BusinessObjectExecutable>();
-        
-        return services.BuildServiceProvider();
-    }
-}
+var host = builder.Build();
+await host.RunAsync();
