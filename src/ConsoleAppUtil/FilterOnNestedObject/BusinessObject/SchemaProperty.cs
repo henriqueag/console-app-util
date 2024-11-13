@@ -15,7 +15,7 @@ public class SchemaProperty
     public string Type { get; init; } = null!;
 
     [JsonPropertyName("filter")]
-    public PropertyFilter Filter { get; init; } = new PropertyFilter();
+    public PropertyFilter Filter { get; init; } = new();
 
     [JsonPropertyName("properties")]
     public List<SchemaProperty> Properties { get; init; } = [];
