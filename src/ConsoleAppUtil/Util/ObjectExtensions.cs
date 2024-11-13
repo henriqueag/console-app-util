@@ -1,7 +1,7 @@
 ﻿using System.Text.Encodings.Web;
 using System.Text.Json;
 
-namespace ConsoleAppUtil;
+namespace ConsoleAppUtil.Util;
 
 public static class ObjectExtensions
 {

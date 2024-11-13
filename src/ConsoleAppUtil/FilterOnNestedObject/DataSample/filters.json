@@ -1,0 +1,62 @@
+{
+    "filter_1": {
+        "operator": "And",
+        "conditions": [
+            {
+                "operator": "Equal",
+                "property": "State",
+                "values": ["CA"]
+            },
+            {
+                "operator": "Like",
+                "property": "City",
+                "values": ["sa"]
+            },
+            {
+                "property": "Orders",
+                "operator": "Split",
+                "conditions": [
+                    {
+                        "operator": "And",
+                        "conditions": [
+                            {
+                                "operator": "NotIn",
+                                "property": "OrderStatus",
+                                "values": [4]
+                            },
+                            {
+                                "operator": "Between",
+                                "property": "OrderDate",
+                                "values": [
+                                    "2016-11-01T00:00:00",
+                                    "2018-05-01T00:00:00"
+                                ]
+                            },
+                            {
+                                "operator": "Split",
+                                "property": "OrderItems",
+                                "conditions": [
+                                    {
+                                        "operator": "AND",
+                                        "conditions": [
+                                            {
+                                                "operator": "LessOrEquals",
+                                                "property": "ListPrice",
+                                                "values": [500]
+                                            },
+                                            {
+                                                "operator": "Equal",
+                                                "property": "Quantity",
+                                                "values": [2]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }                    
+                ]
+            }
+        ]
+    }
+}

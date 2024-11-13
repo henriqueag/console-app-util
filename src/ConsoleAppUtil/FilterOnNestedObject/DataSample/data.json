@@ -1,0 +1,2627 @@
+{
+    "customers": [
+        {
+            "customer_id": 5,
+            "first_name": "Charolette",
+            "last_name": "Rice",
+            "phone": "(916) 381-6003",
+            "email": "charolette.rice@msn.com",
+            "street": "107 River Dr. ",
+            "city": "Sacramento",
+            "state": "CA",
+            "zip_code": "95820"
+        },
+        {
+            "customer_id": 7,
+            "first_name": "Latasha",
+            "last_name": "Hays",
+            "phone": "(716) 986-3359",
+            "email": "latasha.hays@hotmail.com",
+            "street": "7014 Manor Station Rd. ",
+            "city": "Buffalo",
+            "state": "NY",
+            "zip_code": "14215"
+        },
+        {
+            "customer_id": 12,
+            "first_name": "Robby",
+            "last_name": "Sykes",
+            "phone": "(516) 583-7761",
+            "email": "robby.sykes@hotmail.com",
+            "street": "486 Rock Maple Street ",
+            "city": "Hempstead",
+            "state": "NY",
+            "zip_code": "11550"
+        },
+        {
+            "customer_id": 16,
+            "first_name": "Emmitt",
+            "last_name": "Sanchez",
+            "phone": "(212) 945-8823",
+            "email": "emmitt.sanchez@hotmail.com",
+            "street": "461 Squaw Creek Road ",
+            "city": "New York",
+            "state": "NY",
+            "zip_code": "10002"
+        },
+        {
+            "customer_id": 26,
+            "first_name": "Theo",
+            "last_name": "Reese",
+            "phone": "(562) 215-2907",
+            "email": "theo.reese@gmail.com",
+            "street": "8755 W. Wild Horse St. ",
+            "city": "Long Beach",
+            "state": "NY",
+            "zip_code": "11561"
+        },
+        {
+            "customer_id": 31,
+            "first_name": "Williemae",
+            "last_name": "Holloway",
+            "phone": "(510) 246-8375",
+            "email": "williemae.holloway@msn.com",
+            "street": "69 Cypress St. ",
+            "city": "Oakland",
+            "state": "CA",
+            "zip_code": "94603"
+        },
+        {
+            "customer_id": 39,
+            "first_name": "Janetta",
+            "last_name": "Aguirre",
+            "phone": "(717) 670-2634",
+            "email": "janetta.aguirre@aol.com",
+            "street": "214 Second Court ",
+            "city": "Lancaster",
+            "state": "NY",
+            "zip_code": "14086"
+        },
+        {
+            "customer_id": 43,
+            "first_name": "Mozelle",
+            "last_name": "Carter",
+            "phone": "(281) 489-9656",
+            "email": "mozelle.carter@aol.com",
+            "street": "895 Chestnut Ave. ",
+            "city": "Houston",
+            "state": "TX",
+            "zip_code": "77016"
+        },
+        {
+            "customer_id": 56,
+            "first_name": "Lolita",
+            "last_name": "Mosley",
+            "phone": "(281) 363-3309",
+            "email": "lolita.mosley@hotmail.com",
+            "street": "376 S. High Ridge St. ",
+            "city": "Houston",
+            "state": "TX",
+            "zip_code": "77016"
+        },
+        {
+            "customer_id": 67,
+            "first_name": "Tommie",
+            "last_name": "Melton",
+            "phone": "(916) 802-2952",
+            "email": "tommie.melton@gmail.com",
+            "street": "8 West Old York St. ",
+            "city": "Sacramento",
+            "state": "CA",
+            "zip_code": "95820"
+        },
+        {
+            "customer_id": 80,
+            "first_name": "Sarai",
+            "last_name": "Mckee",
+            "phone": "(716) 912-8110",
+            "email": "sarai.mckee@msn.com",
+            "street": "641 Glenwood Avenue ",
+            "city": "Buffalo",
+            "state": "NY",
+            "zip_code": "14215"
+        },
+        {
+            "customer_id": 91,
+            "first_name": "Marvin",
+            "last_name": "Mullins",
+            "phone": "(619) 635-2027",
+            "email": "marvin.mullins@aol.com",
+            "street": "7489 Redwood Drive ",
+            "city": "San Diego",
+            "state": "CA",
+            "zip_code": "92111"
+        },
+        {
+            "customer_id": 93,
+            "first_name": "Corrina",
+            "last_name": "Sawyer",
+            "phone": "(248) 370-1364",
+            "email": "corrina.sawyer@yahoo.com",
+            "street": "95 Briarwood Lane ",
+            "city": "Troy",
+            "state": "NY",
+            "zip_code": "12180"
+        },
+        {
+            "customer_id": 109,
+            "first_name": "Monica",
+            "last_name": "Sears",
+            "phone": "(408) 704-8863",
+            "email": "monica.sears@aol.com",
+            "street": "57 Glenholme St. ",
+            "city": "San Jose",
+            "state": "CA",
+            "zip_code": "95127"
+        },
+        {
+            "customer_id": 110,
+            "first_name": "Ollie",
+            "last_name": "Zimmerman",
+            "phone": "(657) 648-2863",
+            "email": "ollie.zimmerman@yahoo.com",
+            "street": "69 Wood Rd. ",
+            "city": "Anaheim",
+            "state": "CA",
+            "zip_code": "92806"
+        },
+        {
+            "customer_id": 120,
+            "first_name": "Luz",
+            "last_name": "House",
+            "phone": "(559) 114-2580",
+            "email": "luz.house@gmail.com",
+            "street": "491 Railroad Street ",
+            "city": "Fresno",
+            "state": "CA",
+            "zip_code": "93706"
+        },
+        {
+            "customer_id": 123,
+            "first_name": "Robena",
+            "last_name": "Hill",
+            "phone": "(361) 598-4414",
+            "email": "robena.hill@hotmail.com",
+            "street": "263 Cross St. ",
+            "city": "Corpus Christi",
+            "state": "TX",
+            "zip_code": "78418"
+        },
+        {
+            "customer_id": 130,
+            "first_name": "Wes",
+            "last_name": "Stanton",
+            "phone": "(248) 247-5074",
+            "email": "wes.stanton@msn.com",
+            "street": "8662 Tunnel Street ",
+            "city": "Troy",
+            "state": "NY",
+            "zip_code": "12180"
+        },
+        {
+            "customer_id": 134,
+            "first_name": "Brianna",
+            "last_name": "Moss",
+            "phone": "(516) 156-8031",
+            "email": "brianna.moss@msn.com",
+            "street": "4 Longfellow St. ",
+            "city": "Hempstead",
+            "state": "NY",
+            "zip_code": "11550"
+        },
+        {
+            "customer_id": 135,
+            "first_name": "Dorthey",
+            "last_name": "Jackson",
+            "phone": "(281) 926-8010",
+            "email": "dorthey.jackson@msn.com",
+            "street": "9768 Brookside St. ",
+            "city": "Houston",
+            "state": "TX",
+            "zip_code": "77016"
+        }
+    ],
+    "orders": [
+        {
+            "order_id": 12,
+            "customer_id": 91,
+            "order_status": 4,
+            "order_date": "2016-01-06",
+            "required_date": "2016-01-08",
+            "shipped_date": "2016-01-09",
+            "store_id": 1,
+            "staff_id": 2
+        },
+        {
+            "order_id": 34,
+            "customer_id": 80,
+            "order_status": 4,
+            "order_date": "2016-01-22",
+            "required_date": "2016-01-25",
+            "shipped_date": "2016-01-23",
+            "store_id": 2,
+            "staff_id": 6
+        },
+        {
+            "order_id": 104,
+            "customer_id": 7,
+            "order_status": 4,
+            "order_date": "2016-03-03",
+            "required_date": "2016-03-05",
+            "shipped_date": "2016-03-05",
+            "store_id": 2,
+            "staff_id": 7
+        },
+        {
+            "order_id": 108,
+            "customer_id": 12,
+            "order_status": 4,
+            "order_date": "2016-03-06",
+            "required_date": "2016-03-09",
+            "shipped_date": "2016-03-07",
+            "store_id": 2,
+            "staff_id": 6
+        },
+        {
+            "order_id": 157,
+            "customer_id": 43,
+            "order_status": 4,
+            "order_date": "2016-04-03",
+            "required_date": "2016-04-06",
+            "shipped_date": "2016-04-06",
+            "store_id": 3,
+            "staff_id": 8
+        },
+        {
+            "order_id": 162,
+            "customer_id": 31,
+            "order_status": 4,
+            "order_date": "2016-04-06",
+            "required_date": "2016-04-08",
+            "shipped_date": "2016-04-07",
+            "store_id": 1,
+            "staff_id": 3
+        },
+        {
+            "order_id": 184,
+            "customer_id": 134,
+            "order_status": 4,
+            "order_date": "2016-04-19",
+            "required_date": "2016-04-21",
+            "shipped_date": "2016-04-22",
+            "store_id": 2,
+            "staff_id": 7
+        },
+        {
+            "order_id": 256,
+            "customer_id": 26,
+            "order_status": 4,
+            "order_date": "2016-06-04",
+            "required_date": "2016-06-05",
+            "shipped_date": "2016-06-07",
+            "store_id": 2,
+            "staff_id": 7
+        },
+        {
+            "order_id": 264,
+            "customer_id": 5,
+            "order_status": 3,
+            "order_date": "2016-06-10",
+            "required_date": "2016-06-10",
+            "store_id": 1,
+            "staff_id": 3
+        },
+        {
+            "order_id": 350,
+            "customer_id": 31,
+            "order_status": 3,
+            "order_date": "2016-08-03",
+            "required_date": "2016-08-03",
+            "store_id": 1,
+            "staff_id": 3
+        },
+        {
+            "order_id": 352,
+            "customer_id": 16,
+            "order_status": 4,
+            "order_date": "2016-08-03",
+            "required_date": "2016-08-04",
+            "shipped_date": "2016-08-06",
+            "store_id": 2,
+            "staff_id": 7
+        },
+        {
+            "order_id": 424,
+            "customer_id": 67,
+            "order_status": 4,
+            "order_date": "2016-09-08",
+            "required_date": "2016-09-11",
+            "shipped_date": "2016-09-11",
+            "store_id": 1,
+            "staff_id": 3
+        },
+        {
+            "order_id": 571,
+            "customer_id": 5,
+            "order_status": 4,
+            "order_date": "2016-11-24",
+            "required_date": "2016-11-25",
+            "shipped_date": "2016-11-27",
+            "store_id": 1,
+            "staff_id": 2
+        },
+        {
+            "order_id": 626,
+            "customer_id": 130,
+            "order_status": 4,
+            "order_date": "2016-12-25",
+            "required_date": "2016-12-28",
+            "shipped_date": "2016-12-27",
+            "store_id": 2,
+            "staff_id": 7
+        },
+        {
+            "order_id": 715,
+            "customer_id": 12,
+            "order_status": 3,
+            "order_date": "2017-02-15",
+            "required_date": "2017-02-15",
+            "store_id": 2,
+            "staff_id": 6
+        },
+        {
+            "order_id": 770,
+            "customer_id": 135,
+            "order_status": 4,
+            "order_date": "2017-03-09",
+            "required_date": "2017-03-11",
+            "shipped_date": "2017-03-11",
+            "store_id": 3,
+            "staff_id": 9
+        },
+        {
+            "order_id": 778,
+            "customer_id": 56,
+            "order_status": 3,
+            "order_date": "2017-03-15",
+            "required_date": "2017-03-15",
+            "store_id": 3,
+            "staff_id": 9
+        },
+        {
+            "order_id": 907,
+            "customer_id": 120,
+            "order_status": 4,
+            "order_date": "2017-05-24",
+            "required_date": "2017-05-26",
+            "shipped_date": "2017-05-27",
+            "store_id": 1,
+            "staff_id": 2
+        },
+        {
+            "order_id": 934,
+            "customer_id": 93,
+            "order_status": 4,
+            "order_date": "2017-06-09",
+            "required_date": "2017-06-10",
+            "shipped_date": "2017-06-12",
+            "store_id": 2,
+            "staff_id": 7
+        },
+        {
+            "order_id": 935,
+            "customer_id": 43,
+            "order_status": 3,
+            "order_date": "2017-06-10",
+            "required_date": "2017-06-10",
+            "store_id": 3,
+            "staff_id": 8
+        },
+        {
+            "order_id": 1020,
+            "customer_id": 16,
+            "order_status": 3,
+            "order_date": "2017-07-23",
+            "required_date": "2017-07-23",
+            "store_id": 2,
+            "staff_id": 6
+        },
+        {
+            "order_id": 1252,
+            "customer_id": 110,
+            "order_status": 4,
+            "order_date": "2017-11-18",
+            "required_date": "2017-11-20",
+            "shipped_date": "2017-11-21",
+            "store_id": 1,
+            "staff_id": 3
+        },
+        {
+            "order_id": 1280,
+            "customer_id": 123,
+            "order_status": 4,
+            "order_date": "2017-12-01",
+            "required_date": "2017-12-03",
+            "shipped_date": "2017-12-03",
+            "store_id": 3,
+            "staff_id": 9
+        },
+        {
+            "order_id": 1322,
+            "customer_id": 39,
+            "order_status": 4,
+            "order_date": "2017-12-31",
+            "required_date": "2018-01-03",
+            "shipped_date": "2018-01-02",
+            "store_id": 2,
+            "staff_id": 7
+        },
+        {
+            "order_id": 1411,
+            "customer_id": 109,
+            "order_status": 4,
+            "order_date": "2018-03-01",
+            "required_date": "2018-03-02",
+            "shipped_date": "2018-03-02",
+            "store_id": 1,
+            "staff_id": 2
+        },
+        {
+            "order_id": 1413,
+            "customer_id": 56,
+            "order_status": 4,
+            "order_date": "2018-03-01",
+            "required_date": "2018-03-03",
+            "shipped_date": "2018-03-04",
+            "store_id": 3,
+            "staff_id": 8
+        },
+        {
+            "order_id": 1497,
+            "customer_id": 31,
+            "order_status": 2,
+            "order_date": "2018-04-06",
+            "required_date": "2018-04-06",
+            "store_id": 1,
+            "staff_id": 2
+        },
+        {
+            "order_id": 1499,
+            "customer_id": 120,
+            "order_status": 2,
+            "order_date": "2018-04-06",
+            "required_date": "2018-04-06",
+            "store_id": 1,
+            "staff_id": 2
+        },
+        {
+            "order_id": 1510,
+            "customer_id": 16,
+            "order_status": 2,
+            "order_date": "2018-04-09",
+            "required_date": "2018-04-09",
+            "store_id": 2,
+            "staff_id": 6
+        },
+        {
+            "order_id": 1519,
+            "customer_id": 26,
+            "order_status": 2,
+            "order_date": "2018-04-11",
+            "required_date": "2018-04-11",
+            "store_id": 2,
+            "staff_id": 7
+        },
+        {
+            "order_id": 1530,
+            "customer_id": 110,
+            "order_status": 1,
+            "order_date": "2018-04-13",
+            "required_date": "2018-04-13",
+            "store_id": 1,
+            "staff_id": 2
+        },
+        {
+            "order_id": 1532,
+            "customer_id": 7,
+            "order_status": 2,
+            "order_date": "2018-04-13",
+            "required_date": "2018-04-13",
+            "store_id": 2,
+            "staff_id": 7
+        },
+        {
+            "order_id": 1544,
+            "customer_id": 5,
+            "order_status": 1,
+            "order_date": "2018-04-17",
+            "required_date": "2018-04-17",
+            "store_id": 1,
+            "staff_id": 2
+        },
+        {
+            "order_id": 1545,
+            "customer_id": 67,
+            "order_status": 1,
+            "order_date": "2018-04-17",
+            "required_date": "2018-04-17",
+            "store_id": 1,
+            "staff_id": 3
+        },
+        {
+            "order_id": 1546,
+            "customer_id": 91,
+            "order_status": 2,
+            "order_date": "2018-04-17",
+            "required_date": "2018-04-17",
+            "store_id": 1,
+            "staff_id": 3
+        },
+        {
+            "order_id": 1550,
+            "customer_id": 39,
+            "order_status": 1,
+            "order_date": "2018-04-17",
+            "required_date": "2018-04-17",
+            "store_id": 2,
+            "staff_id": 6
+        },
+        {
+            "order_id": 1571,
+            "customer_id": 80,
+            "order_status": 1,
+            "order_date": "2018-04-22",
+            "required_date": "2018-04-22",
+            "store_id": 2,
+            "staff_id": 7
+        },
+        {
+            "order_id": 1576,
+            "customer_id": 12,
+            "order_status": 2,
+            "order_date": "2018-04-23",
+            "required_date": "2018-04-23",
+            "store_id": 2,
+            "staff_id": 7
+        },
+        {
+            "order_id": 1578,
+            "customer_id": 93,
+            "order_status": 2,
+            "order_date": "2018-04-23",
+            "required_date": "2018-04-23",
+            "store_id": 2,
+            "staff_id": 7
+        },
+        {
+            "order_id": 1584,
+            "customer_id": 109,
+            "order_status": 2,
+            "order_date": "2018-04-26",
+            "required_date": "2018-04-26",
+            "store_id": 1,
+            "staff_id": 3
+        },
+        {
+            "order_id": 1597,
+            "customer_id": 56,
+            "order_status": 1,
+            "order_date": "2018-04-28",
+            "required_date": "2018-04-28",
+            "store_id": 3,
+            "staff_id": 9
+        },
+        {
+            "order_id": 1601,
+            "customer_id": 43,
+            "order_status": 1,
+            "order_date": "2018-04-29",
+            "required_date": "2018-04-29",
+            "store_id": 3,
+            "staff_id": 8
+        },
+        {
+            "order_id": 1604,
+            "customer_id": 7,
+            "order_status": 3,
+            "order_date": "2018-06-17",
+            "required_date": "2018-06-17",
+            "store_id": 2,
+            "staff_id": 7
+        },
+        {
+            "order_id": 1605,
+            "customer_id": 123,
+            "order_status": 3,
+            "order_date": "2018-07-01",
+            "required_date": "2018-07-01",
+            "store_id": 3,
+            "staff_id": 8
+        },
+        {
+            "order_id": 1614,
+            "customer_id": 135,
+            "order_status": 3,
+            "order_date": "2018-11-28",
+            "required_date": "2018-11-28",
+            "store_id": 3,
+            "staff_id": 8
+        }
+    ],
+    "order_items": [
+        { "order_id": 12, "item_id": 1, "product_id": 4, "quantity": 2, "list_price": 2899.99, "discount": 0.1 },
+        { "order_id": 12, "item_id": 2, "product_id": 11, "quantity": 1, "list_price": 1680.99, "discount": 0.05 },
+        { "order_id": 34, "item_id": 1, "product_id": 8, "quantity": 2, "list_price": 1799.99, "discount": 0.07 },
+        { "order_id": 34, "item_id": 2, "product_id": 10, "quantity": 2, "list_price": 1549, "discount": 0.1 },
+        { "order_id": 34, "item_id": 3, "product_id": 17, "quantity": 2, "list_price": 429, "discount": 0.2 },
+        { "order_id": 104, "item_id": 1, "product_id": 19, "quantity": 2, "list_price": 449, "discount": 0.1 },
+        { "order_id": 104, "item_id": 2, "product_id": 26, "quantity": 1, "list_price": 599.99, "discount": 0.05 },
+        { "order_id": 108, "item_id": 1, "product_id": 11, "quantity": 1, "list_price": 1680.99, "discount": 0.1 },
+        { "order_id": 108, "item_id": 2, "product_id": 22, "quantity": 2, "list_price": 269.99, "discount": 0.07 },
+        { "order_id": 108, "item_id": 3, "product_id": 16, "quantity": 2, "list_price": 599.99, "discount": 0.05 },
+        { "order_id": 157, "item_id": 1, "product_id": 4, "quantity": 1, "list_price": 2899.99, "discount": 0.1 },
+        { "order_id": 157, "item_id": 2, "product_id": 7, "quantity": 2, "list_price": 3999.99, "discount": 0.07 },
+        { "order_id": 162, "item_id": 1, "product_id": 18, "quantity": 1, "list_price": 449, "discount": 0.07 },
+        { "order_id": 162, "item_id": 2, "product_id": 21, "quantity": 2, "list_price": 269.99, "discount": 0.07 },
+        { "order_id": 162, "item_id": 3, "product_id": 3, "quantity": 2, "list_price": 999.99, "discount": 0.1 },
+        { "order_id": 184, "item_id": 1, "product_id": 4, "quantity": 1, "list_price": 2899.99, "discount": 0.2 },
+        { "order_id": 184, "item_id": 2, "product_id": 5, "quantity": 1, "list_price": 1320.99, "discount": 0.1 },
+        { "order_id": 184, "item_id": 3, "product_id": 14, "quantity": 1, "list_price": 269.99, "discount": 0.1 },
+        { "order_id": 256, "item_id": 1, "product_id": 11, "quantity": 1, "list_price": 1680.99, "discount": 0.1 },
+        { "order_id": 256, "item_id": 2, "product_id": 21, "quantity": 1, "list_price": 269.99, "discount": 0.05 },
+        { "order_id": 264, "item_id": 1, "product_id": 10, "quantity": 1, "list_price": 1549, "discount": 0.2 },
+        { "order_id": 264, "item_id": 2, "product_id": 24, "quantity": 2, "list_price": 549.99, "discount": 0.05 },
+        { "order_id": 264, "item_id": 3, "product_id": 15, "quantity": 2, "list_price": 529.99, "discount": 0.1 },
+        { "order_id": 264, "item_id": 4, "product_id": 3, "quantity": 2, "list_price": 999.99, "discount": 0.07 },
+        { "order_id": 350, "item_id": 1, "product_id": 6, "quantity": 2, "list_price": 469.99, "discount": 0.05 },
+        { "order_id": 350, "item_id": 2, "product_id": 20, "quantity": 1, "list_price": 599.99, "discount": 0.07 },
+        { "order_id": 350, "item_id": 3, "product_id": 3, "quantity": 1, "list_price": 999.99, "discount": 0.07 },
+        { "order_id": 352, "item_id": 1, "product_id": 11, "quantity": 1, "list_price": 1680.99, "discount": 0.2 },
+        { "order_id": 352, "item_id": 2, "product_id": 14, "quantity": 1, "list_price": 269.99, "discount": 0.2 },
+        { "order_id": 424, "item_id": 1, "product_id": 22, "quantity": 1, "list_price": 269.99, "discount": 0.1 },
+        { "order_id": 424, "item_id": 2, "product_id": 6, "quantity": 1, "list_price": 469.99, "discount": 0.05 },
+        { "order_id": 571, "item_id": 1, "product_id": 4, "quantity": 1, "list_price": 2899.99, "discount": 0.05 },
+        { "order_id": 571, "item_id": 2, "product_id": 9, "quantity": 1, "list_price": 2999.99, "discount": 0.1 },
+        { "order_id": 626, "item_id": 1, "product_id": 15, "quantity": 1, "list_price": 529.99, "discount": 0.2 },
+        { "order_id": 715, "item_id": 1, "product_id": 61, "quantity": 2, "list_price": 4999.99, "discount": 0.1 },
+        { "order_id": 715, "item_id": 2, "product_id": 50, "quantity": 1, "list_price": 5999.99, "discount": 0.2 },
+        { "order_id": 770, "item_id": 1, "product_id": 110, "quantity": 1, "list_price": 470.99, "discount": 0.05 },
+        { "order_id": 770, "item_id": 2, "product_id": 42, "quantity": 1, "list_price": 2299.99, "discount": 0.2 },
+        { "order_id": 770, "item_id": 3, "product_id": 103, "quantity": 1, "list_price": 551.99, "discount": 0.2 },
+        { "order_id": 770, "item_id": 4, "product_id": 11, "quantity": 2, "list_price": 1680.99, "discount": 0.05 },
+        { "order_id": 778, "item_id": 1, "product_id": 64, "quantity": 1, "list_price": 489.99, "discount": 0.1 },
+        { "order_id": 778, "item_id": 2, "product_id": 85, "quantity": 1, "list_price": 329.99, "discount": 0.05 },
+        { "order_id": 907, "item_id": 1, "product_id": 84, "quantity": 2, "list_price": 109.99, "discount": 0.07 },
+        { "order_id": 907, "item_id": 2, "product_id": 65, "quantity": 1, "list_price": 346.99, "discount": 0.07 },
+        { "order_id": 934, "item_id": 1, "product_id": 35, "quantity": 2, "list_price": 832.99, "discount": 0.05 },
+        { "order_id": 934, "item_id": 2, "product_id": 48, "quantity": 1, "list_price": 1499.99, "discount": 0.05 },
+        { "order_id": 934, "item_id": 3, "product_id": 18, "quantity": 1, "list_price": 449, "discount": 0.1 },
+        { "order_id": 934, "item_id": 4, "product_id": 61, "quantity": 1, "list_price": 4999.99, "discount": 0.07 },
+        { "order_id": 934, "item_id": 5, "product_id": 56, "quantity": 2, "list_price": 5499.99, "discount": 0.2 },
+        { "order_id": 935, "item_id": 1, "product_id": 65, "quantity": 2, "list_price": 346.99, "discount": 0.2 },
+        { "order_id": 935, "item_id": 2, "product_id": 76, "quantity": 2, "list_price": 299.99, "discount": 0.07 },
+        { "order_id": 935, "item_id": 3, "product_id": 6, "quantity": 1, "list_price": 469.99, "discount": 0.07 },
+        { "order_id": 935, "item_id": 4, "product_id": 38, "quantity": 1, "list_price": 549.99, "discount": 0.07 },
+        { "order_id": 1020, "item_id": 1, "product_id": 20, "quantity": 2, "list_price": 599.99, "discount": 0.05 },
+        { "order_id": 1020, "item_id": 2, "product_id": 69, "quantity": 2, "list_price": 416.99, "discount": 0.05 },
+        { "order_id": 1020, "item_id": 3, "product_id": 15, "quantity": 1, "list_price": 529.99, "discount": 0.07 },
+        { "order_id": 1020, "item_id": 4, "product_id": 57, "quantity": 2, "list_price": 1999.99, "discount": 0.1 },
+        { "order_id": 1020, "item_id": 5, "product_id": 40, "quantity": 2, "list_price": 4999.99, "discount": 0.05 },
+        { "order_id": 1252, "item_id": 1, "product_id": 79, "quantity": 1, "list_price": 402.99, "discount": 0.2 },
+        { "order_id": 1252, "item_id": 2, "product_id": 84, "quantity": 1, "list_price": 109.99, "discount": 0.2 },
+        { "order_id": 1252, "item_id": 3, "product_id": 57, "quantity": 2, "list_price": 1999.99, "discount": 0.05 },
+        { "order_id": 1280, "item_id": 1, "product_id": 72, "quantity": 2, "list_price": 619.99, "discount": 0.07 },
+        { "order_id": 1280, "item_id": 2, "product_id": 74, "quantity": 1, "list_price": 439.99, "discount": 0.05 },
+        { "order_id": 1280, "item_id": 3, "product_id": 52, "quantity": 1, "list_price": 875.99, "discount": 0.07 },
+        { "order_id": 1280, "item_id": 4, "product_id": 63, "quantity": 1, "list_price": 3499.99, "discount": 0.2 },
+        { "order_id": 1322, "item_id": 1, "product_id": 28, "quantity": 2, "list_price": 2499.99, "discount": 0.05 },
+        { "order_id": 1322, "item_id": 2, "product_id": 104, "quantity": 2, "list_price": 481.99, "discount": 0.05 },
+        { "order_id": 1411, "item_id": 1, "product_id": 9, "quantity": 1, "list_price": 2999.99, "discount": 0.1 },
+        { "order_id": 1411, "item_id": 2, "product_id": 308, "quantity": 2, "list_price": 749.99, "discount": 0.2 },
+        { "order_id": 1413, "item_id": 1, "product_id": 297, "quantity": 2, "list_price": 279.99, "discount": 0.05 },
+        { "order_id": 1497, "item_id": 1, "product_id": 141, "quantity": 2, "list_price": 1599.99, "discount": 0.2 },
+        { "order_id": 1497, "item_id": 2, "product_id": 198, "quantity": 2, "list_price": 2999.99, "discount": 0.1 },
+        { "order_id": 1497, "item_id": 3, "product_id": 204, "quantity": 2, "list_price": 3599.99, "discount": 0.07 },
+        { "order_id": 1499, "item_id": 1, "product_id": 110, "quantity": 1, "list_price": 470.99, "discount": 0.05 },
+        { "order_id": 1499, "item_id": 2, "product_id": 208, "quantity": 1, "list_price": 1799.99, "discount": 0.07 },
+        { "order_id": 1499, "item_id": 3, "product_id": 268, "quantity": 2, "list_price": 159.99, "discount": 0.05 },
+        { "order_id": 1499, "item_id": 4, "product_id": 2, "quantity": 1, "list_price": 749.99, "discount": 0.05 },
+        { "order_id": 1499, "item_id": 5, "product_id": 171, "quantity": 2, "list_price": 3199.99, "discount": 0.1 },
+        { "order_id": 1510, "item_id": 1, "product_id": 142, "quantity": 2, "list_price": 3199.99, "discount": 0.05 },
+        { "order_id": 1510, "item_id": 2, "product_id": 68, "quantity": 1, "list_price": 449.99, "discount": 0.1 },
+        { "order_id": 1510, "item_id": 3, "product_id": 251, "quantity": 2, "list_price": 2999.99, "discount": 0.1 },
+        { "order_id": 1510, "item_id": 4, "product_id": 220, "quantity": 2, "list_price": 269.99, "discount": 0.1 },
+        { "order_id": 1510, "item_id": 5, "product_id": 137, "quantity": 1, "list_price": 2599, "discount": 0.05 },
+        { "order_id": 1519, "item_id": 1, "product_id": 150, "quantity": 1, "list_price": 4499.99, "discount": 0.2 },
+        { "order_id": 1519, "item_id": 2, "product_id": 85, "quantity": 2, "list_price": 329.99, "discount": 0.2 },
+        { "order_id": 1519, "item_id": 3, "product_id": 124, "quantity": 2, "list_price": 1499, "discount": 0.07 },
+        { "order_id": 1519, "item_id": 4, "product_id": 65, "quantity": 1, "list_price": 346.99, "discount": 0.2 },
+        { "order_id": 1519, "item_id": 5, "product_id": 265, "quantity": 2, "list_price": 289.99, "discount": 0.05 },
+        { "order_id": 1530, "item_id": 1, "product_id": 213, "quantity": 2, "list_price": 269.99, "discount": 0.1 },
+        { "order_id": 1530, "item_id": 2, "product_id": 116, "quantity": 1, "list_price": 749.99, "discount": 0.1 },
+        { "order_id": 1532, "item_id": 1, "product_id": 209, "quantity": 2, "list_price": 2999.99, "discount": 0.07 },
+        { "order_id": 1544, "item_id": 1, "product_id": 194, "quantity": 2, "list_price": 3499.99, "discount": 0.1 },
+        { "order_id": 1544, "item_id": 2, "product_id": 107, "quantity": 2, "list_price": 416.99, "discount": 0.2 },
+        { "order_id": 1545, "item_id": 1, "product_id": 45, "quantity": 1, "list_price": 869.99, "discount": 0.1 },
+        { "order_id": 1546, "item_id": 1, "product_id": 156, "quantity": 1, "list_price": 6499.99, "discount": 0.1 },
+        { "order_id": 1546, "item_id": 2, "product_id": 185, "quantity": 2, "list_price": 2799.99, "discount": 0.1 },
+        { "order_id": 1546, "item_id": 3, "product_id": 215, "quantity": 1, "list_price": 749.99, "discount": 0.1 },
+        { "order_id": 1546, "item_id": 4, "product_id": 25, "quantity": 1, "list_price": 499.99, "discount": 0.05 },
+        { "order_id": 1550, "item_id": 1, "product_id": 315, "quantity": 2, "list_price": 559.99, "discount": 0.05 },
+        { "order_id": 1550, "item_id": 2, "product_id": 245, "quantity": 1, "list_price": 659.99, "discount": 0.07 },
+        { "order_id": 1550, "item_id": 3, "product_id": 185, "quantity": 2, "list_price": 2799.99, "discount": 0.1 },
+        { "order_id": 1550, "item_id": 4, "product_id": 148, "quantity": 1, "list_price": 5499.99, "discount": 0.07 },
+        { "order_id": 1550, "item_id": 5, "product_id": 86, "quantity": 2, "list_price": 149.99, "discount": 0.05 },
+        { "order_id": 1571, "item_id": 1, "product_id": 312, "quantity": 2, "list_price": 699.99, "discount": 0.1 },
+        { "order_id": 1571, "item_id": 2, "product_id": 212, "quantity": 1, "list_price": 559.99, "discount": 0.07 },
+        { "order_id": 1571, "item_id": 3, "product_id": 20, "quantity": 2, "list_price": 599.99, "discount": 0.2 },
+        { "order_id": 1576, "item_id": 1, "product_id": 69, "quantity": 1, "list_price": 416.99, "discount": 0.05 },
+        { "order_id": 1576, "item_id": 2, "product_id": 293, "quantity": 1, "list_price": 319.99, "discount": 0.05 },
+        { "order_id": 1576, "item_id": 3, "product_id": 202, "quantity": 2, "list_price": 3499.99, "discount": 0.05 },
+        { "order_id": 1578, "item_id": 1, "product_id": 204, "quantity": 2, "list_price": 3599.99, "discount": 0.07 },
+        { "order_id": 1578, "item_id": 2, "product_id": 310, "quantity": 1, "list_price": 899.99, "discount": 0.05 },
+        { "order_id": 1578, "item_id": 3, "product_id": 241, "quantity": 2, "list_price": 749.99, "discount": 0.2 },
+        { "order_id": 1584, "item_id": 1, "product_id": 45, "quantity": 2, "list_price": 869.99, "discount": 0.1 },
+        { "order_id": 1584, "item_id": 2, "product_id": 216, "quantity": 2, "list_price": 899.99, "discount": 0.1 },
+        { "order_id": 1584, "item_id": 3, "product_id": 43, "quantity": 1, "list_price": 5299.99, "discount": 0.2 },
+        { "order_id": 1584, "item_id": 4, "product_id": 187, "quantity": 1, "list_price": 2799.99, "discount": 0.1 },
+        { "order_id": 1584, "item_id": 5, "product_id": 147, "quantity": 2, "list_price": 1799.99, "discount": 0.07 },
+        { "order_id": 1597, "item_id": 1, "product_id": 176, "quantity": 1, "list_price": 3199.99, "discount": 0.07 },
+        { "order_id": 1597, "item_id": 2, "product_id": 59, "quantity": 1, "list_price": 2599.99, "discount": 0.07 },
+        { "order_id": 1601, "item_id": 1, "product_id": 114, "quantity": 2, "list_price": 579.99, "discount": 0.2 },
+        { "order_id": 1601, "item_id": 2, "product_id": 10, "quantity": 1, "list_price": 1549, "discount": 0.2 },
+        { "order_id": 1601, "item_id": 3, "product_id": 220, "quantity": 2, "list_price": 269.99, "discount": 0.07 },
+        { "order_id": 1601, "item_id": 4, "product_id": 7, "quantity": 2, "list_price": 3999.99, "discount": 0.07 },
+        { "order_id": 1601, "item_id": 5, "product_id": 180, "quantity": 1, "list_price": 919.99, "discount": 0.1 },
+        { "order_id": 1604, "item_id": 1, "product_id": 271, "quantity": 1, "list_price": 209.99, "discount": 0.1 },
+        { "order_id": 1605, "item_id": 1, "product_id": 72, "quantity": 1, "list_price": 619.99, "discount": 0.1 },
+        { "order_id": 1605, "item_id": 2, "product_id": 186, "quantity": 1, "list_price": 4499.99, "discount": 0.2 },
+        { "order_id": 1605, "item_id": 3, "product_id": 132, "quantity": 2, "list_price": 1499.99, "discount": 0.1 },
+        { "order_id": 1605, "item_id": 4, "product_id": 301, "quantity": 1, "list_price": 899.99, "discount": 0.1 },
+        { "order_id": 1605, "item_id": 5, "product_id": 29, "quantity": 1, "list_price": 999.99, "discount": 0.07 },
+        { "order_id": 1614, "item_id": 1, "product_id": 124, "quantity": 1, "list_price": 1499, "discount": 0.07 },
+        { "order_id": 1614, "item_id": 2, "product_id": 159, "quantity": 2, "list_price": 2299.99, "discount": 0.07 },
+        { "order_id": 1614, "item_id": 3, "product_id": 213, "quantity": 2, "list_price": 269.99, "discount": 0.2 }
+    ],
+    "full_customers": [
+        {
+            "customer_id": 5,
+            "first_name": "Charolette",
+            "last_name": "Rice",
+            "phone": "(916) 381-6003",
+            "email": "charolette.rice@msn.com",
+            "street": "107 River Dr. ",
+            "city": "Sacramento",
+            "state": "CA",
+            "zip_code": "95820",
+            "orders": [
+                {
+                    "order_id": 264,
+                    "customer_id": 5,
+                    "order_status": 3,
+                    "order_date": "2016-06-10",
+                    "required_date": "2016-06-10",
+                    "store_id": 1,
+                    "staff_id": 3,
+                    "order_items": [
+                        {
+                            "order_id": 264,
+                            "item_id": 1,
+                            "product_id": 10,
+                            "quantity": 1,
+                            "list_price": 1549,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 264,
+                            "item_id": 2,
+                            "product_id": 24,
+                            "quantity": 2,
+                            "list_price": 549.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 264,
+                            "item_id": 3,
+                            "product_id": 15,
+                            "quantity": 2,
+                            "list_price": 529.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 264,
+                            "item_id": 4,
+                            "product_id": 3,
+                            "quantity": 2,
+                            "list_price": 999.99,
+                            "discount": 0.07
+                        }
+                    ]
+                },
+                {
+                    "order_id": 571,
+                    "customer_id": 5,
+                    "order_status": 4,
+                    "order_date": "2016-11-24",
+                    "required_date": "2016-11-25",
+                    "shipped_date": "2016-11-27",
+                    "store_id": 1,
+                    "staff_id": 2,
+                    "order_items": [
+                        {
+                            "order_id": 571,
+                            "item_id": 1,
+                            "product_id": 4,
+                            "quantity": 1,
+                            "list_price": 2899.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 571,
+                            "item_id": 2,
+                            "product_id": 9,
+                            "quantity": 1,
+                            "list_price": 2999.99,
+                            "discount": 0.1
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1544,
+                    "customer_id": 5,
+                    "order_status": 1,
+                    "order_date": "2018-04-17",
+                    "required_date": "2018-04-17",
+                    "store_id": 1,
+                    "staff_id": 2,
+                    "order_items": [
+                        {
+                            "order_id": 1544,
+                            "item_id": 1,
+                            "product_id": 194,
+                            "quantity": 2,
+                            "list_price": 3499.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1544,
+                            "item_id": 2,
+                            "product_id": 107,
+                            "quantity": 2,
+                            "list_price": 416.99,
+                            "discount": 0.2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 7,
+            "first_name": "Latasha",
+            "last_name": "Hays",
+            "phone": "(716) 986-3359",
+            "email": "latasha.hays@hotmail.com",
+            "street": "7014 Manor Station Rd. ",
+            "city": "Buffalo",
+            "state": "NY",
+            "zip_code": "14215",
+            "orders": [
+                {
+                    "order_id": 104,
+                    "customer_id": 7,
+                    "order_status": 4,
+                    "order_date": "2016-03-03",
+                    "required_date": "2016-03-05",
+                    "shipped_date": "2016-03-05",
+                    "store_id": 2,
+                    "staff_id": 7,
+                    "order_items": [
+                        {
+                            "order_id": 104,
+                            "item_id": 1,
+                            "product_id": 19,
+                            "quantity": 2,
+                            "list_price": 449,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 104,
+                            "item_id": 2,
+                            "product_id": 26,
+                            "quantity": 1,
+                            "list_price": 599.99,
+                            "discount": 0.05
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1532,
+                    "customer_id": 7,
+                    "order_status": 2,
+                    "order_date": "2018-04-13",
+                    "required_date": "2018-04-13",
+                    "store_id": 2,
+                    "staff_id": 7,
+                    "order_items": [
+                        {
+                            "order_id": 1532,
+                            "item_id": 1,
+                            "product_id": 209,
+                            "quantity": 2,
+                            "list_price": 2999.99,
+                            "discount": 0.07
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1604,
+                    "customer_id": 7,
+                    "order_status": 3,
+                    "order_date": "2018-06-17",
+                    "required_date": "2018-06-17",
+                    "store_id": 2,
+                    "staff_id": 7,
+                    "order_items": [
+                        {
+                            "order_id": 1604,
+                            "item_id": 1,
+                            "product_id": 271,
+                            "quantity": 1,
+                            "list_price": 209.99,
+                            "discount": 0.1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 12,
+            "first_name": "Robby",
+            "last_name": "Sykes",
+            "phone": "(516) 583-7761",
+            "email": "robby.sykes@hotmail.com",
+            "street": "486 Rock Maple Street ",
+            "city": "Hempstead",
+            "state": "NY",
+            "zip_code": "11550",
+            "orders": [
+                {
+                    "order_id": 108,
+                    "customer_id": 12,
+                    "order_status": 4,
+                    "order_date": "2016-03-06",
+                    "required_date": "2016-03-09",
+                    "shipped_date": "2016-03-07",
+                    "store_id": 2,
+                    "staff_id": 6,
+                    "order_items": [
+                        {
+                            "order_id": 108,
+                            "item_id": 1,
+                            "product_id": 11,
+                            "quantity": 1,
+                            "list_price": 1680.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 108,
+                            "item_id": 2,
+                            "product_id": 22,
+                            "quantity": 2,
+                            "list_price": 269.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 108,
+                            "item_id": 3,
+                            "product_id": 16,
+                            "quantity": 2,
+                            "list_price": 599.99,
+                            "discount": 0.05
+                        }
+                    ]
+                },
+                {
+                    "order_id": 715,
+                    "customer_id": 12,
+                    "order_status": 3,
+                    "order_date": "2017-02-15",
+                    "required_date": "2017-02-15",
+                    "store_id": 2,
+                    "staff_id": 6,
+                    "order_items": [
+                        {
+                            "order_id": 715,
+                            "item_id": 1,
+                            "product_id": 61,
+                            "quantity": 2,
+                            "list_price": 4999.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 715,
+                            "item_id": 2,
+                            "product_id": 50,
+                            "quantity": 1,
+                            "list_price": 5999.99,
+                            "discount": 0.2
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1576,
+                    "customer_id": 12,
+                    "order_status": 2,
+                    "order_date": "2018-04-23",
+                    "required_date": "2018-04-23",
+                    "store_id": 2,
+                    "staff_id": 7,
+                    "order_items": [
+                        {
+                            "order_id": 1576,
+                            "item_id": 1,
+                            "product_id": 69,
+                            "quantity": 1,
+                            "list_price": 416.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 1576,
+                            "item_id": 2,
+                            "product_id": 293,
+                            "quantity": 1,
+                            "list_price": 319.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 1576,
+                            "item_id": 3,
+                            "product_id": 202,
+                            "quantity": 2,
+                            "list_price": 3499.99,
+                            "discount": 0.05
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 16,
+            "first_name": "Emmitt",
+            "last_name": "Sanchez",
+            "phone": "(212) 945-8823",
+            "email": "emmitt.sanchez@hotmail.com",
+            "street": "461 Squaw Creek Road ",
+            "city": "New York",
+            "state": "NY",
+            "zip_code": "10002",
+            "orders": [
+                {
+                    "order_id": 352,
+                    "customer_id": 16,
+                    "order_status": 4,
+                    "order_date": "2016-08-03",
+                    "required_date": "2016-08-04",
+                    "shipped_date": "2016-08-06",
+                    "store_id": 2,
+                    "staff_id": 7,
+                    "order_items": [
+                        {
+                            "order_id": 352,
+                            "item_id": 1,
+                            "product_id": 11,
+                            "quantity": 1,
+                            "list_price": 1680.99,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 352,
+                            "item_id": 2,
+                            "product_id": 14,
+                            "quantity": 1,
+                            "list_price": 269.99,
+                            "discount": 0.2
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1020,
+                    "customer_id": 16,
+                    "order_status": 3,
+                    "order_date": "2017-07-23",
+                    "required_date": "2017-07-23",
+                    "store_id": 2,
+                    "staff_id": 6,
+                    "order_items": [
+                        {
+                            "order_id": 1020,
+                            "item_id": 1,
+                            "product_id": 20,
+                            "quantity": 2,
+                            "list_price": 599.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 1020,
+                            "item_id": 2,
+                            "product_id": 69,
+                            "quantity": 2,
+                            "list_price": 416.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 1020,
+                            "item_id": 3,
+                            "product_id": 15,
+                            "quantity": 1,
+                            "list_price": 529.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 1020,
+                            "item_id": 4,
+                            "product_id": 57,
+                            "quantity": 2,
+                            "list_price": 1999.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1020,
+                            "item_id": 5,
+                            "product_id": 40,
+                            "quantity": 2,
+                            "list_price": 4999.99,
+                            "discount": 0.05
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1510,
+                    "customer_id": 16,
+                    "order_status": 2,
+                    "order_date": "2018-04-09",
+                    "required_date": "2018-04-09",
+                    "store_id": 2,
+                    "staff_id": 6,
+                    "order_items": [
+                        {
+                            "order_id": 1510,
+                            "item_id": 1,
+                            "product_id": 142,
+                            "quantity": 2,
+                            "list_price": 3199.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 1510,
+                            "item_id": 2,
+                            "product_id": 68,
+                            "quantity": 1,
+                            "list_price": 449.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1510,
+                            "item_id": 3,
+                            "product_id": 251,
+                            "quantity": 2,
+                            "list_price": 2999.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1510,
+                            "item_id": 4,
+                            "product_id": 220,
+                            "quantity": 2,
+                            "list_price": 269.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1510,
+                            "item_id": 5,
+                            "product_id": 137,
+                            "quantity": 1,
+                            "list_price": 2599,
+                            "discount": 0.05
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 26,
+            "first_name": "Theo",
+            "last_name": "Reese",
+            "phone": "(562) 215-2907",
+            "email": "theo.reese@gmail.com",
+            "street": "8755 W. Wild Horse St. ",
+            "city": "Long Beach",
+            "state": "NY",
+            "zip_code": "11561",
+            "orders": [
+                {
+                    "order_id": 256,
+                    "customer_id": 26,
+                    "order_status": 4,
+                    "order_date": "2016-06-04",
+                    "required_date": "2016-06-05",
+                    "shipped_date": "2016-06-07",
+                    "store_id": 2,
+                    "staff_id": 7,
+                    "order_items": [
+                        {
+                            "order_id": 256,
+                            "item_id": 1,
+                            "product_id": 11,
+                            "quantity": 1,
+                            "list_price": 1680.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 256,
+                            "item_id": 2,
+                            "product_id": 21,
+                            "quantity": 1,
+                            "list_price": 269.99,
+                            "discount": 0.05
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1519,
+                    "customer_id": 26,
+                    "order_status": 2,
+                    "order_date": "2018-04-11",
+                    "required_date": "2018-04-11",
+                    "store_id": 2,
+                    "staff_id": 7,
+                    "order_items": [
+                        {
+                            "order_id": 1519,
+                            "item_id": 1,
+                            "product_id": 150,
+                            "quantity": 1,
+                            "list_price": 4499.99,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 1519,
+                            "item_id": 2,
+                            "product_id": 85,
+                            "quantity": 2,
+                            "list_price": 329.99,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 1519,
+                            "item_id": 3,
+                            "product_id": 124,
+                            "quantity": 2,
+                            "list_price": 1499,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 1519,
+                            "item_id": 4,
+                            "product_id": 65,
+                            "quantity": 1,
+                            "list_price": 346.99,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 1519,
+                            "item_id": 5,
+                            "product_id": 265,
+                            "quantity": 2,
+                            "list_price": 289.99,
+                            "discount": 0.05
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 31,
+            "first_name": "Williemae",
+            "last_name": "Holloway",
+            "phone": "(510) 246-8375",
+            "email": "williemae.holloway@msn.com",
+            "street": "69 Cypress St. ",
+            "city": "Oakland",
+            "state": "CA",
+            "zip_code": "94603",
+            "orders": [
+                {
+                    "order_id": 162,
+                    "customer_id": 31,
+                    "order_status": 4,
+                    "order_date": "2016-04-06",
+                    "required_date": "2016-04-08",
+                    "shipped_date": "2016-04-07",
+                    "store_id": 1,
+                    "staff_id": 3,
+                    "order_items": [
+                        {
+                            "order_id": 162,
+                            "item_id": 1,
+                            "product_id": 18,
+                            "quantity": 1,
+                            "list_price": 449,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 162,
+                            "item_id": 2,
+                            "product_id": 21,
+                            "quantity": 2,
+                            "list_price": 269.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 162,
+                            "item_id": 3,
+                            "product_id": 3,
+                            "quantity": 2,
+                            "list_price": 999.99,
+                            "discount": 0.1
+                        }
+                    ]
+                },
+                {
+                    "order_id": 350,
+                    "customer_id": 31,
+                    "order_status": 3,
+                    "order_date": "2016-08-03",
+                    "required_date": "2016-08-03",
+                    "store_id": 1,
+                    "staff_id": 3,
+                    "order_items": [
+                        {
+                            "order_id": 350,
+                            "item_id": 1,
+                            "product_id": 6,
+                            "quantity": 2,
+                            "list_price": 469.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 350,
+                            "item_id": 2,
+                            "product_id": 20,
+                            "quantity": 1,
+                            "list_price": 599.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 350,
+                            "item_id": 3,
+                            "product_id": 3,
+                            "quantity": 1,
+                            "list_price": 999.99,
+                            "discount": 0.07
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1497,
+                    "customer_id": 31,
+                    "order_status": 2,
+                    "order_date": "2018-04-06",
+                    "required_date": "2018-04-06",
+                    "store_id": 1,
+                    "staff_id": 2,
+                    "order_items": [
+                        {
+                            "order_id": 1497,
+                            "item_id": 1,
+                            "product_id": 141,
+                            "quantity": 2,
+                            "list_price": 1599.99,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 1497,
+                            "item_id": 2,
+                            "product_id": 198,
+                            "quantity": 2,
+                            "list_price": 2999.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1497,
+                            "item_id": 3,
+                            "product_id": 204,
+                            "quantity": 2,
+                            "list_price": 3599.99,
+                            "discount": 0.07
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 39,
+            "first_name": "Janetta",
+            "last_name": "Aguirre",
+            "phone": "(717) 670-2634",
+            "email": "janetta.aguirre@aol.com",
+            "street": "214 Second Court ",
+            "city": "Lancaster",
+            "state": "NY",
+            "zip_code": "14086",
+            "orders": [
+                {
+                    "order_id": 1322,
+                    "customer_id": 39,
+                    "order_status": 4,
+                    "order_date": "2017-12-31",
+                    "required_date": "2018-01-03",
+                    "shipped_date": "2018-01-02",
+                    "store_id": 2,
+                    "staff_id": 7,
+                    "order_items": [
+                        {
+                            "order_id": 1322,
+                            "item_id": 1,
+                            "product_id": 28,
+                            "quantity": 2,
+                            "list_price": 2499.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 1322,
+                            "item_id": 2,
+                            "product_id": 104,
+                            "quantity": 2,
+                            "list_price": 481.99,
+                            "discount": 0.05
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1550,
+                    "customer_id": 39,
+                    "order_status": 1,
+                    "order_date": "2018-04-17",
+                    "required_date": "2018-04-17",
+                    "store_id": 2,
+                    "staff_id": 6,
+                    "order_items": [
+                        {
+                            "order_id": 1550,
+                            "item_id": 1,
+                            "product_id": 315,
+                            "quantity": 2,
+                            "list_price": 559.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 1550,
+                            "item_id": 2,
+                            "product_id": 245,
+                            "quantity": 1,
+                            "list_price": 659.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 1550,
+                            "item_id": 3,
+                            "product_id": 185,
+                            "quantity": 2,
+                            "list_price": 2799.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1550,
+                            "item_id": 4,
+                            "product_id": 148,
+                            "quantity": 1,
+                            "list_price": 5499.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 1550,
+                            "item_id": 5,
+                            "product_id": 86,
+                            "quantity": 2,
+                            "list_price": 149.99,
+                            "discount": 0.05
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 43,
+            "first_name": "Mozelle",
+            "last_name": "Carter",
+            "phone": "(281) 489-9656",
+            "email": "mozelle.carter@aol.com",
+            "street": "895 Chestnut Ave. ",
+            "city": "Houston",
+            "state": "TX",
+            "zip_code": "77016",
+            "orders": [
+                {
+                    "order_id": 157,
+                    "customer_id": 43,
+                    "order_status": 4,
+                    "order_date": "2016-04-03",
+                    "required_date": "2016-04-06",
+                    "shipped_date": "2016-04-06",
+                    "store_id": 3,
+                    "staff_id": 8,
+                    "order_items": [
+                        {
+                            "order_id": 157,
+                            "item_id": 1,
+                            "product_id": 4,
+                            "quantity": 1,
+                            "list_price": 2899.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 157,
+                            "item_id": 2,
+                            "product_id": 7,
+                            "quantity": 2,
+                            "list_price": 3999.99,
+                            "discount": 0.07
+                        }
+                    ]
+                },
+                {
+                    "order_id": 935,
+                    "customer_id": 43,
+                    "order_status": 3,
+                    "order_date": "2017-06-10",
+                    "required_date": "2017-06-10",
+                    "store_id": 3,
+                    "staff_id": 8,
+                    "order_items": [
+                        {
+                            "order_id": 935,
+                            "item_id": 1,
+                            "product_id": 65,
+                            "quantity": 2,
+                            "list_price": 346.99,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 935,
+                            "item_id": 2,
+                            "product_id": 76,
+                            "quantity": 2,
+                            "list_price": 299.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 935,
+                            "item_id": 3,
+                            "product_id": 6,
+                            "quantity": 1,
+                            "list_price": 469.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 935,
+                            "item_id": 4,
+                            "product_id": 38,
+                            "quantity": 1,
+                            "list_price": 549.99,
+                            "discount": 0.07
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1601,
+                    "customer_id": 43,
+                    "order_status": 1,
+                    "order_date": "2018-04-29",
+                    "required_date": "2018-04-29",
+                    "store_id": 3,
+                    "staff_id": 8,
+                    "order_items": [
+                        {
+                            "order_id": 1601,
+                            "item_id": 1,
+                            "product_id": 114,
+                            "quantity": 2,
+                            "list_price": 579.99,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 1601,
+                            "item_id": 2,
+                            "product_id": 10,
+                            "quantity": 1,
+                            "list_price": 1549,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 1601,
+                            "item_id": 3,
+                            "product_id": 220,
+                            "quantity": 2,
+                            "list_price": 269.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 1601,
+                            "item_id": 4,
+                            "product_id": 7,
+                            "quantity": 2,
+                            "list_price": 3999.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 1601,
+                            "item_id": 5,
+                            "product_id": 180,
+                            "quantity": 1,
+                            "list_price": 919.99,
+                            "discount": 0.1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 56,
+            "first_name": "Lolita",
+            "last_name": "Mosley",
+            "phone": "(281) 363-3309",
+            "email": "lolita.mosley@hotmail.com",
+            "street": "376 S. High Ridge St. ",
+            "city": "Houston",
+            "state": "TX",
+            "zip_code": "77016",
+            "orders": [
+                {
+                    "order_id": 778,
+                    "customer_id": 56,
+                    "order_status": 3,
+                    "order_date": "2017-03-15",
+                    "required_date": "2017-03-15",
+                    "store_id": 3,
+                    "staff_id": 9,
+                    "order_items": [
+                        {
+                            "order_id": 778,
+                            "item_id": 1,
+                            "product_id": 64,
+                            "quantity": 1,
+                            "list_price": 489.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 778,
+                            "item_id": 2,
+                            "product_id": 85,
+                            "quantity": 1,
+                            "list_price": 329.99,
+                            "discount": 0.05
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1413,
+                    "customer_id": 56,
+                    "order_status": 4,
+                    "order_date": "2018-03-01",
+                    "required_date": "2018-03-03",
+                    "shipped_date": "2018-03-04",
+                    "store_id": 3,
+                    "staff_id": 8,
+                    "order_items": [
+                        {
+                            "order_id": 1413,
+                            "item_id": 1,
+                            "product_id": 297,
+                            "quantity": 2,
+                            "list_price": 279.99,
+                            "discount": 0.05
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1597,
+                    "customer_id": 56,
+                    "order_status": 1,
+                    "order_date": "2018-04-28",
+                    "required_date": "2018-04-28",
+                    "store_id": 3,
+                    "staff_id": 9,
+                    "order_items": [
+                        {
+                            "order_id": 1597,
+                            "item_id": 1,
+                            "product_id": 176,
+                            "quantity": 1,
+                            "list_price": 3199.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 1597,
+                            "item_id": 2,
+                            "product_id": 59,
+                            "quantity": 1,
+                            "list_price": 2599.99,
+                            "discount": 0.07
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 67,
+            "first_name": "Tommie",
+            "last_name": "Melton",
+            "phone": "(916) 802-2952",
+            "email": "tommie.melton@gmail.com",
+            "street": "8 West Old York St. ",
+            "city": "Sacramento",
+            "state": "CA",
+            "zip_code": "95820",
+            "orders": [
+                {
+                    "order_id": 424,
+                    "customer_id": 67,
+                    "order_status": 4,
+                    "order_date": "2016-09-08",
+                    "required_date": "2016-09-11",
+                    "shipped_date": "2016-09-11",
+                    "store_id": 1,
+                    "staff_id": 3,
+                    "order_items": [
+                        {
+                            "order_id": 424,
+                            "item_id": 1,
+                            "product_id": 22,
+                            "quantity": 1,
+                            "list_price": 269.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 424,
+                            "item_id": 2,
+                            "product_id": 6,
+                            "quantity": 1,
+                            "list_price": 469.99,
+                            "discount": 0.05
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1545,
+                    "customer_id": 67,
+                    "order_status": 1,
+                    "order_date": "2018-04-17",
+                    "required_date": "2018-04-17",
+                    "store_id": 1,
+                    "staff_id": 3,
+                    "order_items": [
+                        {
+                            "order_id": 1545,
+                            "item_id": 1,
+                            "product_id": 45,
+                            "quantity": 1,
+                            "list_price": 869.99,
+                            "discount": 0.1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 80,
+            "first_name": "Sarai",
+            "last_name": "Mckee",
+            "phone": "(716) 912-8110",
+            "email": "sarai.mckee@msn.com",
+            "street": "641 Glenwood Avenue ",
+            "city": "Buffalo",
+            "state": "NY",
+            "zip_code": "14215",
+            "orders": [
+                {
+                    "order_id": 34,
+                    "customer_id": 80,
+                    "order_status": 4,
+                    "order_date": "2016-01-22",
+                    "required_date": "2016-01-25",
+                    "shipped_date": "2016-01-23",
+                    "store_id": 2,
+                    "staff_id": 6,
+                    "order_items": [
+                        {
+                            "order_id": 34,
+                            "item_id": 1,
+                            "product_id": 8,
+                            "quantity": 2,
+                            "list_price": 1799.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 34,
+                            "item_id": 2,
+                            "product_id": 10,
+                            "quantity": 2,
+                            "list_price": 1549,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 34,
+                            "item_id": 3,
+                            "product_id": 17,
+                            "quantity": 2,
+                            "list_price": 429,
+                            "discount": 0.2
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1571,
+                    "customer_id": 80,
+                    "order_status": 1,
+                    "order_date": "2018-04-22",
+                    "required_date": "2018-04-22",
+                    "store_id": 2,
+                    "staff_id": 7,
+                    "order_items": [
+                        {
+                            "order_id": 1571,
+                            "item_id": 1,
+                            "product_id": 312,
+                            "quantity": 2,
+                            "list_price": 699.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1571,
+                            "item_id": 2,
+                            "product_id": 212,
+                            "quantity": 1,
+                            "list_price": 559.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 1571,
+                            "item_id": 3,
+                            "product_id": 20,
+                            "quantity": 2,
+                            "list_price": 599.99,
+                            "discount": 0.2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 91,
+            "first_name": "Marvin",
+            "last_name": "Mullins",
+            "phone": "(619) 635-2027",
+            "email": "marvin.mullins@aol.com",
+            "street": "7489 Redwood Drive ",
+            "city": "San Diego",
+            "state": "CA",
+            "zip_code": "92111",
+            "orders": [
+                {
+                    "order_id": 12,
+                    "customer_id": 91,
+                    "order_status": 4,
+                    "order_date": "2016-01-06",
+                    "required_date": "2016-01-08",
+                    "shipped_date": "2016-01-09",
+                    "store_id": 1,
+                    "staff_id": 2,
+                    "order_items": [
+                        {
+                            "order_id": 12,
+                            "item_id": 1,
+                            "product_id": 4,
+                            "quantity": 2,
+                            "list_price": 2899.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 12,
+                            "item_id": 2,
+                            "product_id": 11,
+                            "quantity": 1,
+                            "list_price": 1680.99,
+                            "discount": 0.05
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1546,
+                    "customer_id": 91,
+                    "order_status": 2,
+                    "order_date": "2018-04-17",
+                    "required_date": "2018-04-17",
+                    "store_id": 1,
+                    "staff_id": 3,
+                    "order_items": [
+                        {
+                            "order_id": 1546,
+                            "item_id": 1,
+                            "product_id": 156,
+                            "quantity": 1,
+                            "list_price": 6499.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1546,
+                            "item_id": 2,
+                            "product_id": 185,
+                            "quantity": 2,
+                            "list_price": 2799.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1546,
+                            "item_id": 3,
+                            "product_id": 215,
+                            "quantity": 1,
+                            "list_price": 749.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1546,
+                            "item_id": 4,
+                            "product_id": 25,
+                            "quantity": 1,
+                            "list_price": 499.99,
+                            "discount": 0.05
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 93,
+            "first_name": "Corrina",
+            "last_name": "Sawyer",
+            "phone": "(248) 370-1364",
+            "email": "corrina.sawyer@yahoo.com",
+            "street": "95 Briarwood Lane ",
+            "city": "Troy",
+            "state": "NY",
+            "zip_code": "12180",
+            "orders": [
+                {
+                    "order_id": 934,
+                    "customer_id": 93,
+                    "order_status": 4,
+                    "order_date": "2017-06-09",
+                    "required_date": "2017-06-10",
+                    "shipped_date": "2017-06-12",
+                    "store_id": 2,
+                    "staff_id": 7,
+                    "order_items": [
+                        {
+                            "order_id": 934,
+                            "item_id": 1,
+                            "product_id": 35,
+                            "quantity": 2,
+                            "list_price": 832.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 934,
+                            "item_id": 2,
+                            "product_id": 48,
+                            "quantity": 1,
+                            "list_price": 1499.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 934,
+                            "item_id": 3,
+                            "product_id": 18,
+                            "quantity": 1,
+                            "list_price": 449,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 934,
+                            "item_id": 4,
+                            "product_id": 61,
+                            "quantity": 1,
+                            "list_price": 4999.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 934,
+                            "item_id": 5,
+                            "product_id": 56,
+                            "quantity": 2,
+                            "list_price": 5499.99,
+                            "discount": 0.2
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1578,
+                    "customer_id": 93,
+                    "order_status": 2,
+                    "order_date": "2018-04-23",
+                    "required_date": "2018-04-23",
+                    "store_id": 2,
+                    "staff_id": 7,
+                    "order_items": [
+                        {
+                            "order_id": 1578,
+                            "item_id": 1,
+                            "product_id": 204,
+                            "quantity": 2,
+                            "list_price": 3599.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 1578,
+                            "item_id": 2,
+                            "product_id": 310,
+                            "quantity": 1,
+                            "list_price": 899.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 1578,
+                            "item_id": 3,
+                            "product_id": 241,
+                            "quantity": 2,
+                            "list_price": 749.99,
+                            "discount": 0.2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 109,
+            "first_name": "Monica",
+            "last_name": "Sears",
+            "phone": "(408) 704-8863",
+            "email": "monica.sears@aol.com",
+            "street": "57 Glenholme St. ",
+            "city": "San Jose",
+            "state": "CA",
+            "zip_code": "95127",
+            "orders": [
+                {
+                    "order_id": 1411,
+                    "customer_id": 109,
+                    "order_status": 4,
+                    "order_date": "2018-03-01",
+                    "required_date": "2018-03-02",
+                    "shipped_date": "2018-03-02",
+                    "store_id": 1,
+                    "staff_id": 2,
+                    "order_items": [
+                        {
+                            "order_id": 1411,
+                            "item_id": 1,
+                            "product_id": 9,
+                            "quantity": 1,
+                            "list_price": 2999.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1411,
+                            "item_id": 2,
+                            "product_id": 308,
+                            "quantity": 2,
+                            "list_price": 749.99,
+                            "discount": 0.2
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1584,
+                    "customer_id": 109,
+                    "order_status": 2,
+                    "order_date": "2018-04-26",
+                    "required_date": "2018-04-26",
+                    "store_id": 1,
+                    "staff_id": 3,
+                    "order_items": [
+                        {
+                            "order_id": 1584,
+                            "item_id": 1,
+                            "product_id": 45,
+                            "quantity": 2,
+                            "list_price": 869.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1584,
+                            "item_id": 2,
+                            "product_id": 216,
+                            "quantity": 2,
+                            "list_price": 899.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1584,
+                            "item_id": 3,
+                            "product_id": 43,
+                            "quantity": 1,
+                            "list_price": 5299.99,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 1584,
+                            "item_id": 4,
+                            "product_id": 187,
+                            "quantity": 1,
+                            "list_price": 2799.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1584,
+                            "item_id": 5,
+                            "product_id": 147,
+                            "quantity": 2,
+                            "list_price": 1799.99,
+                            "discount": 0.07
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 110,
+            "first_name": "Ollie",
+            "last_name": "Zimmerman",
+            "phone": "(657) 648-2863",
+            "email": "ollie.zimmerman@yahoo.com",
+            "street": "69 Wood Rd. ",
+            "city": "Anaheim",
+            "state": "CA",
+            "zip_code": "92806",
+            "orders": [
+                {
+                    "order_id": 1252,
+                    "customer_id": 110,
+                    "order_status": 4,
+                    "order_date": "2017-11-18",
+                    "required_date": "2017-11-20",
+                    "shipped_date": "2017-11-21",
+                    "store_id": 1,
+                    "staff_id": 3,
+                    "order_items": [
+                        {
+                            "order_id": 1252,
+                            "item_id": 1,
+                            "product_id": 79,
+                            "quantity": 1,
+                            "list_price": 402.99,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 1252,
+                            "item_id": 2,
+                            "product_id": 84,
+                            "quantity": 1,
+                            "list_price": 109.99,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 1252,
+                            "item_id": 3,
+                            "product_id": 57,
+                            "quantity": 2,
+                            "list_price": 1999.99,
+                            "discount": 0.05
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1530,
+                    "customer_id": 110,
+                    "order_status": 1,
+                    "order_date": "2018-04-13",
+                    "required_date": "2018-04-13",
+                    "store_id": 1,
+                    "staff_id": 2,
+                    "order_items": [
+                        {
+                            "order_id": 1530,
+                            "item_id": 1,
+                            "product_id": 213,
+                            "quantity": 2,
+                            "list_price": 269.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1530,
+                            "item_id": 2,
+                            "product_id": 116,
+                            "quantity": 1,
+                            "list_price": 749.99,
+                            "discount": 0.1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 120,
+            "first_name": "Luz",
+            "last_name": "House",
+            "phone": "(559) 114-2580",
+            "email": "luz.house@gmail.com",
+            "street": "491 Railroad Street ",
+            "city": "Fresno",
+            "state": "CA",
+            "zip_code": "93706",
+            "orders": [
+                {
+                    "order_id": 907,
+                    "customer_id": 120,
+                    "order_status": 4,
+                    "order_date": "2017-05-24",
+                    "required_date": "2017-05-26",
+                    "shipped_date": "2017-05-27",
+                    "store_id": 1,
+                    "staff_id": 2,
+                    "order_items": [
+                        {
+                            "order_id": 907,
+                            "item_id": 1,
+                            "product_id": 84,
+                            "quantity": 2,
+                            "list_price": 109.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 907,
+                            "item_id": 2,
+                            "product_id": 65,
+                            "quantity": 1,
+                            "list_price": 346.99,
+                            "discount": 0.07
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1499,
+                    "customer_id": 120,
+                    "order_status": 2,
+                    "order_date": "2018-04-06",
+                    "required_date": "2018-04-06",
+                    "store_id": 1,
+                    "staff_id": 2,
+                    "order_items": [
+                        {
+                            "order_id": 1499,
+                            "item_id": 1,
+                            "product_id": 110,
+                            "quantity": 1,
+                            "list_price": 470.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 1499,
+                            "item_id": 2,
+                            "product_id": 208,
+                            "quantity": 1,
+                            "list_price": 1799.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 1499,
+                            "item_id": 3,
+                            "product_id": 268,
+                            "quantity": 2,
+                            "list_price": 159.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 1499,
+                            "item_id": 4,
+                            "product_id": 2,
+                            "quantity": 1,
+                            "list_price": 749.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 1499,
+                            "item_id": 5,
+                            "product_id": 171,
+                            "quantity": 2,
+                            "list_price": 3199.99,
+                            "discount": 0.1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 123,
+            "first_name": "Robena",
+            "last_name": "Hill",
+            "phone": "(361) 598-4414",
+            "email": "robena.hill@hotmail.com",
+            "street": "263 Cross St. ",
+            "city": "Corpus Christi",
+            "state": "TX",
+            "zip_code": "78418",
+            "orders": [
+                {
+                    "order_id": 1280,
+                    "customer_id": 123,
+                    "order_status": 4,
+                    "order_date": "2017-12-01",
+                    "required_date": "2017-12-03",
+                    "shipped_date": "2017-12-03",
+                    "store_id": 3,
+                    "staff_id": 9,
+                    "order_items": [
+                        {
+                            "order_id": 1280,
+                            "item_id": 1,
+                            "product_id": 72,
+                            "quantity": 2,
+                            "list_price": 619.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 1280,
+                            "item_id": 2,
+                            "product_id": 74,
+                            "quantity": 1,
+                            "list_price": 439.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 1280,
+                            "item_id": 3,
+                            "product_id": 52,
+                            "quantity": 1,
+                            "list_price": 875.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 1280,
+                            "item_id": 4,
+                            "product_id": 63,
+                            "quantity": 1,
+                            "list_price": 3499.99,
+                            "discount": 0.2
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1605,
+                    "customer_id": 123,
+                    "order_status": 3,
+                    "order_date": "2018-07-01",
+                    "required_date": "2018-07-01",
+                    "store_id": 3,
+                    "staff_id": 8,
+                    "order_items": [
+                        {
+                            "order_id": 1605,
+                            "item_id": 1,
+                            "product_id": 72,
+                            "quantity": 1,
+                            "list_price": 619.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1605,
+                            "item_id": 2,
+                            "product_id": 186,
+                            "quantity": 1,
+                            "list_price": 4499.99,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 1605,
+                            "item_id": 3,
+                            "product_id": 132,
+                            "quantity": 2,
+                            "list_price": 1499.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1605,
+                            "item_id": 4,
+                            "product_id": 301,
+                            "quantity": 1,
+                            "list_price": 899.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 1605,
+                            "item_id": 5,
+                            "product_id": 29,
+                            "quantity": 1,
+                            "list_price": 999.99,
+                            "discount": 0.07
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 130,
+            "first_name": "Wes",
+            "last_name": "Stanton",
+            "phone": "(248) 247-5074",
+            "email": "wes.stanton@msn.com",
+            "street": "8662 Tunnel Street ",
+            "city": "Troy",
+            "state": "NY",
+            "zip_code": "12180",
+            "orders": [
+                {
+                    "order_id": 626,
+                    "customer_id": 130,
+                    "order_status": 4,
+                    "order_date": "2016-12-25",
+                    "required_date": "2016-12-28",
+                    "shipped_date": "2016-12-27",
+                    "store_id": 2,
+                    "staff_id": 7,
+                    "order_items": [
+                        {
+                            "order_id": 626,
+                            "item_id": 1,
+                            "product_id": 15,
+                            "quantity": 1,
+                            "list_price": 529.99,
+                            "discount": 0.2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 134,
+            "first_name": "Brianna",
+            "last_name": "Moss",
+            "phone": "(516) 156-8031",
+            "email": "brianna.moss@msn.com",
+            "street": "4 Longfellow St. ",
+            "city": "Hempstead",
+            "state": "NY",
+            "zip_code": "11550",
+            "orders": [
+                {
+                    "order_id": 184,
+                    "customer_id": 134,
+                    "order_status": 4,
+                    "order_date": "2016-04-19",
+                    "required_date": "2016-04-21",
+                    "shipped_date": "2016-04-22",
+                    "store_id": 2,
+                    "staff_id": 7,
+                    "order_items": [
+                        {
+                            "order_id": 184,
+                            "item_id": 1,
+                            "product_id": 4,
+                            "quantity": 1,
+                            "list_price": 2899.99,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 184,
+                            "item_id": 2,
+                            "product_id": 5,
+                            "quantity": 1,
+                            "list_price": 1320.99,
+                            "discount": 0.1
+                        },
+                        {
+                            "order_id": 184,
+                            "item_id": 3,
+                            "product_id": 14,
+                            "quantity": 1,
+                            "list_price": 269.99,
+                            "discount": 0.1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "customer_id": 135,
+            "first_name": "Dorthey",
+            "last_name": "Jackson",
+            "phone": "(281) 926-8010",
+            "email": "dorthey.jackson@msn.com",
+            "street": "9768 Brookside St. ",
+            "city": "Houston",
+            "state": "TX",
+            "zip_code": "77016",
+            "orders": [
+                {
+                    "order_id": 770,
+                    "customer_id": 135,
+                    "order_status": 4,
+                    "order_date": "2017-03-09",
+                    "required_date": "2017-03-11",
+                    "shipped_date": "2017-03-11",
+                    "store_id": 3,
+                    "staff_id": 9,
+                    "order_items": [
+                        {
+                            "order_id": 770,
+                            "item_id": 1,
+                            "product_id": 110,
+                            "quantity": 1,
+                            "list_price": 470.99,
+                            "discount": 0.05
+                        },
+                        {
+                            "order_id": 770,
+                            "item_id": 2,
+                            "product_id": 42,
+                            "quantity": 1,
+                            "list_price": 2299.99,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 770,
+                            "item_id": 3,
+                            "product_id": 103,
+                            "quantity": 1,
+                            "list_price": 551.99,
+                            "discount": 0.2
+                        },
+                        {
+                            "order_id": 770,
+                            "item_id": 4,
+                            "product_id": 11,
+                            "quantity": 2,
+                            "list_price": 1680.99,
+                            "discount": 0.05
+                        }
+                    ]
+                },
+                {
+                    "order_id": 1614,
+                    "customer_id": 135,
+                    "order_status": 3,
+                    "order_date": "2018-11-28",
+                    "required_date": "2018-11-28",
+                    "store_id": 3,
+                    "staff_id": 8,
+                    "order_items": [
+                        {
+                            "order_id": 1614,
+                            "item_id": 1,
+                            "product_id": 124,
+                            "quantity": 1,
+                            "list_price": 1499,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 1614,
+                            "item_id": 2,
+                            "product_id": 159,
+                            "quantity": 2,
+                            "list_price": 2299.99,
+                            "discount": 0.07
+                        },
+                        {
+                            "order_id": 1614,
+                            "item_id": 3,
+                            "product_id": 213,
+                            "quantity": 2,
+                            "list_price": 269.99,
+                            "discount": 0.2
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
