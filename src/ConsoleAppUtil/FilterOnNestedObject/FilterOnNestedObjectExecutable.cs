@@ -42,7 +42,7 @@ public class FilterOnNestedObjectExecutable : IExecutable
             data = customers
         };
         
-        File.WriteAllText(@"C:\Temp\spike.json", result.ToJson());
+        File.WriteAllText(@"FilterOnNestedObject\DataSample\filtered-data.json", result.ToJson());
         
         return Task.CompletedTask;
     }

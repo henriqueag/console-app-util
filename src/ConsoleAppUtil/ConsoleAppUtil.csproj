@@ -26,5 +26,6 @@
 
     <ItemGroup>
         <EmbeddedResource Include="FilterOnNestedObject\DataSample\data.json"/>
+        <EmbeddedResource Include="FilterOnNestedObject\DataSample\filtered-data.json"/>
     </ItemGroup>
 </Project>

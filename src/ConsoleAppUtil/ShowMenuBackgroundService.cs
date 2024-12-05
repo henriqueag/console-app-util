@@ -76,6 +76,12 @@ public class OrchestratorBackgroundService(IServiceProvider services) : Backgrou
         }
 
         var componentName = Constants.Components[componentId];
+
+        if (componentName == Constants.ComponentName.Exit)
+        {
+            Environment.Exit(0);
+        }
+
         Console.WriteLine();
         
         return componentName;

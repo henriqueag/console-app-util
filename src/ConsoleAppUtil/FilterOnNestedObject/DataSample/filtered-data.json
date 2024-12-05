@@ -1,0 +1,114 @@
+{
+  "queries": {
+    "Customers": "SELECT * FROM [Customers] WHERE [State] = @p0 AND LOWER([City]) like @p1",
+    "OrderItems": "SELECT * FROM [OrderItems] \nINNER JOIN [Orders] ON [Orders].[OrderId] = [OrderItems].[OrderId] WHERE [ListPrice] <= @p0 AND [Quantity] = @p1",
+    "Orders": "SELECT * FROM [Orders] \nINNER JOIN [Customers] ON [Customers].[CustomerId] = [Orders].[CustomerId] WHERE [OrderStatus] NOT IN (@p0) AND [OrderDate] BETWEEN @p1 AND @p2"
+  },
+  "data": [
+    {
+      "customer_id": 5,
+      "first_name": "Charolette",
+      "last_name": "Rice",
+      "phone": "(916) 381-6003",
+      "email": "charolette.rice@msn.com",
+      "street": "107 River Dr. ",
+      "city": "Sacramento",
+      "state": "CA",
+      "zip_code": "95820",
+      "orders": [
+        {
+          "order_id": 1544,
+          "customer_id": 5,
+          "order_status": 1,
+          "order_date": "2018-04-17T00:00:00",
+          "required_date": "2018-04-17T00:00:00",
+          "shipped_date": "0001-01-01T00:00:00",
+          "store_id": 1,
+          "staff_id": 2,
+          "order_items": [
+            {
+              "order_id": 1544,
+              "item_id": 2,
+              "product_id": 107,
+              "quantity": 2,
+              "list_price": 416.99,
+              "discount": 0.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "customer_id": 67,
+      "first_name": "Tommie",
+      "last_name": "Melton",
+      "phone": "(916) 802-2952",
+      "email": "tommie.melton@gmail.com",
+      "street": "8 West Old York St. ",
+      "city": "Sacramento",
+      "state": "CA",
+      "zip_code": "95820",
+      "orders": [
+        {
+          "order_id": 1545,
+          "customer_id": 67,
+          "order_status": 1,
+          "order_date": "2018-04-17T00:00:00",
+          "required_date": "2018-04-17T00:00:00",
+          "shipped_date": "0001-01-01T00:00:00",
+          "store_id": 1,
+          "staff_id": 3,
+          "order_items": []
+        }
+      ]
+    },
+    {
+      "customer_id": 91,
+      "first_name": "Marvin",
+      "last_name": "Mullins",
+      "phone": "(619) 635-2027",
+      "email": "marvin.mullins@aol.com",
+      "street": "7489 Redwood Drive ",
+      "city": "San Diego",
+      "state": "CA",
+      "zip_code": "92111",
+      "orders": [
+        {
+          "order_id": 1546,
+          "customer_id": 91,
+          "order_status": 2,
+          "order_date": "2018-04-17T00:00:00",
+          "required_date": "2018-04-17T00:00:00",
+          "shipped_date": "0001-01-01T00:00:00",
+          "store_id": 1,
+          "staff_id": 3,
+          "order_items": []
+        }
+      ]
+    },
+    {
+      "customer_id": 109,
+      "first_name": "Monica",
+      "last_name": "Sears",
+      "phone": "(408) 704-8863",
+      "email": "monica.sears@aol.com",
+      "street": "57 Glenholme St. ",
+      "city": "San Jose",
+      "state": "CA",
+      "zip_code": "95127",
+      "orders": [
+        {
+          "order_id": 1584,
+          "customer_id": 109,
+          "order_status": 2,
+          "order_date": "2018-04-26T00:00:00",
+          "required_date": "2018-04-26T00:00:00",
+          "shipped_date": "0001-01-01T00:00:00",
+          "store_id": 1,
+          "staff_id": 3,
+          "order_items": []
+        }
+      ]
+    }
+  ]
+}
