@@ -34,13 +34,7 @@ public class FilterOnNestedObjectExecutable : IExecutable
         orders.ForEach(o => o.OrderItems = orderItems.Where(oi => oi.OrderId == o.OrderId).ToList());
         customers.ForEach(c => c.Orders = orders.Where(o => o.CustomerId == c.CustomerId).ToList());
 
-        var result = new
-        {
-            queries = sqlResults
-                .Select(kvp => (kvp.Key, Value: kvp.Value.Sql))
-                .ToDictionary(tuple => tuple.Key, tuple => tuple.Value),
-            data = customers
-        };
+        var result = MapResult(sqlResults, customers);
         
         File.WriteAllText(@"FilterOnNestedObject\DataSample\filtered-data.json", result.ToJson());
         
@@ -68,5 +62,20 @@ public class FilterOnNestedObjectExecutable : IExecutable
         }
         
         return result;
+    }
+
+    private static object MapResult(IDictionary<string, SqlResult> sqlResults, IEnumerable<object> data)
+    {
+        var queries = sqlResults.ToDictionary(
+            kvp => kvp.Key,
+            kvp => kvp.Value.NamedBindings.Aggregate(kvp.Value.Sql, (current, pair) => pair.Value switch
+            {
+                string => current.Replace(pair.Key, $"'{pair.Value}'"),
+                DateTime => current.Replace(pair.Key, $"'{pair.Value}'"),
+                _ => current.Replace(pair.Key, pair.Value.ToString())
+            })
+        );
+
+        return new { queries, data };
     }
 }

@@ -1,8 +1,8 @@
 {
   "queries": {
-    "Customers": "SELECT * FROM [Customers] WHERE [State] = @p0 AND LOWER([City]) like @p1",
-    "OrderItems": "SELECT * FROM [OrderItems] \nINNER JOIN [Orders] ON [Orders].[OrderId] = [OrderItems].[OrderId] WHERE [ListPrice] <= @p0 AND [Quantity] = @p1",
-    "Orders": "SELECT * FROM [Orders] \nINNER JOIN [Customers] ON [Customers].[CustomerId] = [Orders].[CustomerId] WHERE [OrderStatus] NOT IN (@p0) AND [OrderDate] BETWEEN @p1 AND @p2"
+    "Customers": "SELECT * FROM [Customers] WHERE [State] = 'CA' AND LOWER([City]) like '%sa%'",
+    "OrderItems": "SELECT * FROM [OrderItems] \nINNER JOIN [Orders] ON [Orders].[OrderId] = [OrderItems].[OrderId] WHERE [ListPrice] <= 500 AND [Quantity] = 2",
+    "Orders": "SELECT * FROM [Orders] \nINNER JOIN [Customers] ON [Customers].[CustomerId] = [Orders].[CustomerId] WHERE [OrderStatus] NOT IN (4) AND [OrderDate] BETWEEN '01/11/2016 00:00:00' AND '01/05/2018 00:00:00'"
   },
   "data": [
     {
