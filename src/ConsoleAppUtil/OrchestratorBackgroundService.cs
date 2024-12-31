@@ -17,6 +17,11 @@ public class OrchestratorBackgroundService(IServiceProvider services) : Backgrou
                     option = GetSelectedOptions();
                     if (option != null) break;
                 }
+
+                if (option == Constants.ComponentName.Exit)
+                {
+                    Environment.Exit(0);
+                }
                 
                 var service = services.GetKeyedService<IExecutable>(option)!;
 
@@ -53,7 +58,7 @@ public class OrchestratorBackgroundService(IServiceProvider services) : Backgrou
         Console.WriteLine("\nSelecione uma opção:");
         for (var i = 0; i < Constants.Components.Length; i++)
         {
-            Console.WriteLine($"{i + 1} - {Constants.Components[i]}");
+            Console.WriteLine($"{i} - {Constants.Components[i]}");
         }
         Console.Write("\nOpção: ");
     }
@@ -68,7 +73,7 @@ public class OrchestratorBackgroundService(IServiceProvider services) : Backgrou
             return null;
         }
         
-        var componentId = int.Parse(line) - 1;
+        var componentId = int.Parse(line);
         if (componentId >= Constants.Components.Length)
         {
             Console.WriteLine();

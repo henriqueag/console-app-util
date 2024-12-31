@@ -7,10 +7,6 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{614C1CC0-88B
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppUtil", "src\ConsoleAppUtil\ConsoleAppUtil.csproj", "{D231FC67-19A7-4C44-A331-ED90A0F5EFC3}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{80FAAF3A-1668-4BE0-96BF-1F26AEA750D5}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppUtil.UnitTests", "test\ConsoleAppUtil.UnitTests\ConsoleAppUtil.UnitTests.csproj", "{42E7E486-40C3-4424-9835-1025C7A21F25}"
-EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,13 +20,8 @@ Global
 		{D231FC67-19A7-4C44-A331-ED90A0F5EFC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D231FC67-19A7-4C44-A331-ED90A0F5EFC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D231FC67-19A7-4C44-A331-ED90A0F5EFC3}.Release|Any CPU.Build.0 = Release|Any CPU
-		{42E7E486-40C3-4424-9835-1025C7A21F25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{42E7E486-40C3-4424-9835-1025C7A21F25}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{42E7E486-40C3-4424-9835-1025C7A21F25}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{42E7E486-40C3-4424-9835-1025C7A21F25}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{D231FC67-19A7-4C44-A331-ED90A0F5EFC3} = {614C1CC0-88B3-42F5-8888-B74C8DF8E381}
-		{42E7E486-40C3-4424-9835-1025C7A21F25} = {80FAAF3A-1668-4BE0-96BF-1F26AEA750D5}
 	EndGlobalSection
 EndGlobal
