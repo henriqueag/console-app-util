@@ -1,0 +1,65 @@
+{
+    "operator": "And",
+    "conditions": [
+        {
+            "operator": "Equal",
+            "property": "property1",
+            "values": [
+                "value1"
+            ]
+        },
+        {
+            "operator": "Like",
+            "property": "property2",
+            "values": [
+                "value2"
+            ]
+        },
+        {
+            "operator": "Split",
+            "property": "nestedProperty1",
+            "filters": {
+                "operator": "And",
+                "conditions": [
+                    {
+                        "operator": "GreaterThan",
+                        "property": "property1",
+                        "values": [
+                            100
+                        ]
+                    },
+                    {
+                        "operator": "LessOrEquals",
+                        "property": "property2",
+                        "values": [
+                            "2025-09-03T11:28:40.9339494-03:00"
+                        ]
+                    },
+                    {
+                        "operator": "Split",
+                        "property": "nestedProperty2",
+                        "filters": {
+                            "operator": "Or",
+                            "conditions": [
+                                {
+                                    "operator": "Equal",
+                                    "property": "childProperty1",
+                                    "values": [
+                                        true
+                                    ]
+                                },
+                                {
+                                    "operator": "LessOrEquals",
+                                    "property": "childProperty2",
+                                    "values": [
+                                        21000
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

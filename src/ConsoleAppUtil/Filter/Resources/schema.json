@@ -1,0 +1,52 @@
+[
+    {
+        "name": "property1",
+        "type": "string",
+        "filters": "Optional",
+        "properties": []
+    },
+    {
+        "name": "property2",
+        "type": "string",
+        "filters": "Optional",
+        "properties": []
+    },
+    {
+        "name": "nestedProperty1",
+        "type": "array",
+        "filters": "Optional",
+        "properties": [
+            {
+                "name": "property1",
+                "type": "number",
+                "filters": "Optional",
+                "properties": []
+            },
+            {
+                "name": "property2",
+                "type": "date",
+                "filters": "Optional",
+                "properties": []
+            },
+            {
+                "name": "nestedProperty2",
+                "type": "array",
+                "filters": "Optional",
+                "properties": [
+                    {
+                        "name": "childProperty1",
+                        "type": "boolean",
+                        "filters": "Optional",
+                        "properties": []
+                    },
+                    {
+                        "name": "childProperty2",
+                        "type": "number",
+                        "filters": "Optional",
+                        "properties": []
+                    }
+                ]
+            }
+        ]
+    }
+]

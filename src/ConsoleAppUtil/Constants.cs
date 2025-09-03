@@ -4,11 +4,13 @@ public static class Constants
 {
     public static string[] Components { get; } = 
     [
-        ComponentName.Exit
+        ComponentName.Exit,
+        ComponentName.Filter
     ];
     
     public static class ComponentName
     {
         public const string Exit = "Exit";
+        public const string Filter = "Filter";
     }
 }
