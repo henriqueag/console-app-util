@@ -1,5 +1,5 @@
-using Bogus;
 using FluentValidation;
+using FluentValidation.Results;
 using ValidationResult = FluentValidation.Results.ValidationResult;
 
 namespace ConsoleAppUtil.Filter;
@@ -7,21 +7,115 @@ namespace ConsoleAppUtil.Filter;
 public class FilterValidator : AbstractValidator<Filter>
 {
     private readonly Dictionary<string, Property> _schema = new();
-
+    
     public FilterValidator()
     {
-        
+        FlattenSchema(ResourceDataRepository.Schema.Properties);
+        ConfigureRules();
     }
 
-    public override Task<ValidationResult> ValidateAsync(ValidationContext<Filter> context, CancellationToken cancellation = new CancellationToken())
+    public override async Task<ValidationResult> ValidateAsync(ValidationContext<Filter> context, CancellationToken cancellation = default)
     {
-        var filter = TransformFilter(context.InstanceToValidate);
+        var filter = NormalizeFilterPaths(context.InstanceToValidate);
         var copyContext = context.CloneForChildValidator(filter);
+        
+        await base.ValidateAsync(copyContext, cancellation);
+        
         var filterValidator = new FilterDataValidator(_schema);
-        return filterValidator.ValidateAsync(copyContext, cancellation);
+        var dataValidationResult = await filterValidator.ValidateAsync(copyContext, cancellation);
+
+        var comparer = EqualityComparer<ValidationFailure>.Create(
+            equals: (a, b) => a?.ErrorCode == b?.ErrorCode,
+            getHashCode: failure => failure.ErrorCode?.GetHashCode() ?? 0
+        );
+        
+        dataValidationResult.Errors = dataValidationResult.Errors.Distinct(comparer).ToList();
+        
+        return dataValidationResult;
     }
 
-    private void PlanifySchema(IEnumerable<Property> properties, string? parentPath = null)
+    private void ConfigureRules()
+    {
+        When(x => x.Parent == null, () =>
+        {
+            RuleFor(x => x.Operator)
+                .Must(x => x is OperatorType.And or OperatorType.Or)
+                .WithErrorCode("first-condition-should-be-aggregate-operator");
+        });
+        
+        RuleFor(x => x)
+            .Must(HaveAllRequiredProperties)
+            .WithErrorCode("all-required-filters-required");
+        
+        RuleFor(x => x)
+            .Must(HaveUniqueParameters)
+            .WithErrorCode("duplicate-parameters-not-allowed");
+        
+        RuleFor(x => x)
+            .Must(HaveUniqueParametersFromBusinessObject)
+            .WithErrorCode("duplicate-parameters-business-object-not-allowed");
+    }
+
+    private bool HaveAllRequiredProperties(Filter filter)
+    {
+        var requiredProperties = _schema.Where(x => x.Value.Filters == PropertyFilter.Required).Select(x => x.Key);
+        var usedProperties = GetUsedProperties(filter);
+        var missingProperties = requiredProperties.Where(rp => usedProperties.All(ip => ip != rp));
+        return !missingProperties.Any();
+    }
+    
+    private static bool HaveUniqueParameters(Filter filter)
+    {
+        var parameters = GetAllParameters(filter).ToList();
+        return parameters.Distinct().Count() == parameters.Count;
+    }
+    
+    private static bool HaveUniqueParametersFromBusinessObject(Filter filter)
+    {
+        var filterParameters = GetAllParameters(filter);
+        var businessObjectParameters = ResourceDataRepository.Schema.Parameters.Select(x => x.Name);
+        var hasDuplicated = filterParameters.Any(fp => businessObjectParameters.Contains(fp));
+        return !hasDuplicated;
+    }
+    
+    private static IEnumerable<string> GetAllParameters(Filter filter)
+    {
+        foreach (var parameter in filter.Parameters ?? [])
+        {
+            yield return parameter;
+        }
+            
+        foreach (var condition in filter.Conditions ?? [])
+        {
+            foreach (var parameter in GetAllParameters(condition))
+            {
+                yield return parameter;
+            }
+        }
+    }
+    
+    private List<string> GetUsedProperties(Filter filter)
+    {
+        return GetAllUsedProperties(filter, _schema).Select(x => x.Name).ToList();
+
+        static IEnumerable<Property> GetAllUsedProperties(Filter filter, Dictionary<string, Property> schema)
+        {
+            if (!string.IsNullOrEmpty(filter.Property) && schema.TryGetValue(filter.Property!, out _))
+            {
+                yield return new Property { Name = filter.Property! };
+            }
+            
+            foreach (var filterCondition in filter.Conditions ?? [])
+            {
+                foreach (var property in GetAllUsedProperties(filterCondition, schema))
+                {
+                    yield return property;
+                }
+            }
+        }
+    }
+    
+    private void FlattenSchema(IEnumerable<Property> properties, string? parentPath = null)
     {
         foreach (var property in properties)
         {
@@ -29,29 +123,26 @@ public class FilterValidator : AbstractValidator<Filter>
                 ? property.Name 
                 : $"{parentPath}.{property.Name}";
             
-            _schema.TryAdd(currentPath, property);
+            _schema.TryAdd(currentPath.ToLower(), property);
 
             if (property.Properties.Any())
             {
-                PlanifySchema(property.Properties, currentPath);
+                FlattenSchema(property.Properties, currentPath);
             }
         }
     }
     
-    // Método para transformar o filtro, atualizando as propriedades com caminhos completos
-    private static Filter TransformFilter(Filter filter, string? parentPath = null)
+    private static Filter NormalizeFilterPaths(Filter filter, string? parentPath = null)
     {
-        // Cria uma cópia do filtro para não modificar o original
         var transformedFilter = new Filter
         {
             Operator = filter.Operator,
-            Property = ResolvePropertyPath(filter.Property, parentPath),
+            Property = (BuildPropertyPath(filter.Property, parentPath) ?? string.Empty).ToLower(),
             Values = filter.Values,
             Parameters = filter.Parameters,
             Conditions = new List<Filter>()
         };
 
-        // Determina o contexto para as condições filhas
         var childContext = parentPath;
         if (filter.Operator == OperatorType.Split && !string.IsNullOrEmpty(filter.Property))
         {
@@ -60,20 +151,18 @@ public class FilterValidator : AbstractValidator<Filter>
                 : $"{parentPath}.{filter.Property}";
         }
 
-        // Transforma recursivamente as condições filhas
         if (filter.Conditions?.Count > 0)
         {
             foreach (var condition in filter.Conditions)
             {
-                transformedFilter.Conditions.Add(TransformFilter(condition, childContext));
+                transformedFilter.Conditions.Add(NormalizeFilterPaths(condition, childContext));
             }
         }
 
         return transformedFilter;
     }
     
-    // Método auxiliar para resolver o caminho da propriedade
-    private static string? ResolvePropertyPath(string? propertyName, string? parentPath)
+    private static string? BuildPropertyPath(string? propertyName, string? parentPath)
     {
         if (string.IsNullOrEmpty(propertyName))
             return propertyName;
@@ -81,88 +170,5 @@ public class FilterValidator : AbstractValidator<Filter>
         return string.IsNullOrEmpty(parentPath) 
             ? propertyName 
             : $"{parentPath}.{propertyName}";
-    }
-}
-
-
-public class FilterDataValidator : AbstractValidator<Filter>
-{
-    private readonly Dictionary<string, Property> _schema = new();
-    
-    public FilterDataValidator(Dictionary<string, Property> schema)
-    {
-        _schema = schema;
-    }
-
-    private void ConfigureRules()
-    {
-        // O operador é obrigatório. != OperatorType.None
-        RuleFor(x => x.Operator)
-            .Must(x => x != OperatorType.None)
-            .WithErrorCode("operator-required-none");
-        
-        /*
-         * Operador And e Or:
-         * - Filtro raiz precisa ser And ou Or
-         * - Precisa ter no mínimo 1 condição
-         */
-        RuleFor(x => x.Conditions)
-            .Must(x => x?.Count > 0)
-            .When(x => x.Operator is OperatorType.And or OperatorType.Or)
-            .WithErrorCode("minimum-one-condition-for-aggregate-operator");
-        
-        /*
-         * Operador Split:
-         * - Deve ter propriedade do tipo array vinculada a condição
-         * - Deve ter pelo no máximo 1 condição com operador And ou Or
-         */
-        When(x => x.Operator == OperatorType.Split, () =>
-        {
-            RuleFor(x => x.Property)
-                .NotEmpty()
-                .WithErrorCode("split-operator-required-property");
-            
-            RuleFor(x => x.Property)
-                .Must(BeArrayType)
-                .When(x => !string.IsNullOrEmpty(x.Property))
-                .WithErrorCode("split-operator-required-property-of-type-array");
-            
-            RuleFor(x => x.Conditions)
-                .Must(BeAggregateCondition)
-                .WithErrorCode("maximum-one-aggregate-condition-for-split-operator");
-        });
-        
-        /*
-         * Validação no filtro completo:
-         * - Todas as propriedades que possue filter.isRequired=true precisam estar no filtro
-         * - Os parâmetros do filtro não podem ter nomes iguais
-         * - Os parâmetros do filtro não podem ter o mesmo nome que parâmetros do objeto de negócio
-         */
-
-        /*
-         * Validações nas propriedades:
-         * - O operador deve respeitar o tipo da propriedade
-         * - O nome da propriedade não deve exceder o tamanho máximo
-         * - A propriedade deve ser filtrável
-         * - A propriedade deve ter parâmetros ou valores, nunca os dois
-         */
-    }
-    
-    private void ConfigureSplitOperatorRules()
-    {
-        
-    }
-
-    private bool BeArrayType(string? property)
-    {
-        return _schema.TryGetValue(property!, out var propertySchema) && propertySchema.Type == "array";
-    }
-    
-    private static bool BeAggregateCondition(ICollection<Filter>? conditions)
-    {
-        conditions ??= new List<Filter>();
-        
-        return conditions.Count == 1 
-            && conditions.First().Operator is OperatorType.And or OperatorType.Or;
     }
 }

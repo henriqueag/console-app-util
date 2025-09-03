@@ -6,29 +6,30 @@ namespace ConsoleAppUtil.Filter;
 
 public class FilterExecutable : IExecutable, IDisposable
 {
+    private static readonly JsonSerializerOptions s_serializerOptions = new()
+    {
+        WriteIndented = true
+    };
+    
     public string ComponentName => Constants.ComponentName.Filter;
 
     private FilterDbContext DbContext { get; } = FilterDbContext.New();
     private ResourceFileWatcher ResourceFileWatcher { get; } = new();
     
-    public async Task ExecuteAsync()
+    public Task ExecuteAsync()
     {
-        return;
+        ResourceFileWatcher.FilterChanged += async (_, __) =>
+        {
+            await Task.Delay(100);
+            
+            Console.Clear();
+            
+            var filterRequest = ResourceDataRepository.Filter;
+            var filter = CreateFilter(filterRequest, new BusinessObject());
+            await ValidateFilterAsync(filter);
+        };
         
-        var filter = CreateFilter(new BusinessObject());
-        var businessObject = new BusinessObject();
-        
-        // var filter = Filter.NewAggregation(OperatorType.And);
-        
-        var validationResult = await new FilterValidator().ValidateAsync(filter);
-        //
-        // Console.WriteLine(JsonSerializer.Serialize(validationResult.Errors.Select(x => x.ErrorCode)));
-        
-        // var filter = await Init();
-        
-        //filter?.Serialize();
-        
-        Console.WriteLine();
+        return Task.CompletedTask;
     }
     
     public void Dispose()
@@ -39,32 +40,46 @@ public class FilterExecutable : IExecutable, IDisposable
         ResourceFileWatcher.Dispose();
     }
 
-    private async Task<Filter?> Init()
+    private static async Task ValidateFilterAsync(Filter filter)
     {
-        var businessObjectId = Guid.Parse("51a6e72e-8794-4001-8721-16ce4cedb819");
-        var businessObject = await DbContext.BusinessObjects.FindAsync(businessObjectId);
+        var validator = new FilterValidator();
+        var result = await validator.ValidateAsync(filter);
 
-        if (businessObject is not null)
-        {
-            return await GetRootFilter(businessObject);
-        }
-        
-        businessObject = new BusinessObject
-        {
-            Id = Guid.Parse("51a6e72e-8794-4001-8721-16ce4cedb819"),
-            Name = "businessObject"
-        };
-            
-        DbContext.BusinessObjects.Add(businessObject);
-        await DbContext.SaveChangesAsync();
-            
-        var filter = CreateFilter(businessObject);
-
-        DbContext.Filters.Add(filter);
-        await DbContext.SaveChangesAsync();
-
-        return filter;
+        Console.WriteLine(
+            JsonSerializer.Serialize(new
+            {
+                result.IsValid, 
+                Errors = result.Errors.Select(x => x.ErrorCode)
+            }, s_serializerOptions)
+        );
     }
+
+    // private async Task<Filter?> Init()
+    // {
+    //     var businessObjectId = Guid.Parse("51a6e72e-8794-4001-8721-16ce4cedb819");
+    //     var businessObject = await DbContext.BusinessObjects.FindAsync(businessObjectId);
+    //
+    //     if (businessObject is not null)
+    //     {
+    //         return await GetRootFilter(businessObject);
+    //     }
+    //     
+    //     businessObject = new BusinessObject
+    //     {
+    //         Id = Guid.Parse("51a6e72e-8794-4001-8721-16ce4cedb819"),
+    //         Name = "businessObject"
+    //     };
+    //         
+    //     DbContext.BusinessObjects.Add(businessObject);
+    //     await DbContext.SaveChangesAsync();
+    //         
+    //     var filter = CreateFilter(businessObject);
+    //
+    //     DbContext.Filters.Add(filter);
+    //     await DbContext.SaveChangesAsync();
+    //
+    //     return filter;
+    // }
     
     private async Task<Filter?> GetRootFilter(BusinessObject businessObject)
     {
@@ -76,10 +91,8 @@ public class FilterExecutable : IExecutable, IDisposable
         return filters.FirstOrDefault(x => x.Parent is null);
     }
 
-    private static Filter CreateFilter(BusinessObject businessObject)
+    private static Filter CreateFilter(FilterRequest filterRequest, BusinessObject businessObject)
     {
-        var filterRequest = CreateFilterRequest();
-
         var root = filterRequest.ToFilter();
 
         var order = 1;
@@ -106,7 +119,19 @@ public class FilterExecutable : IExecutable, IDisposable
 
         if (condition is { Operator: OperatorType.Split, Filters: not null })
         {
-            condition.Conditions?.Add(condition.Filters);
+            var splitAggregationFilter = condition.Filters.ToFilter();
+            
+            splitAggregationFilter.BusinessObject = businessObject;
+            splitAggregationFilter.Order = ++order;
+            splitAggregationFilter.Parent = filterCondition;
+
+            filterCondition.Conditions?.Add(splitAggregationFilter);
+
+            foreach (var splitCondition in condition.Filters.Conditions ?? [])
+            {
+                FillFilterConditions(splitCondition, splitAggregationFilter, businessObject, ++order);
+            }
+            
             condition.Filters = null;
         }
         

@@ -11,6 +11,8 @@ public class ResourceFileWatcher : IDisposable
     
     private readonly FileSystemWatcher _watcher;
     private readonly string _resourcePath;
+    
+    public event EventHandler? FilterChanged;
 
     public ResourceFileWatcher()
     {
@@ -35,7 +37,7 @@ public class ResourceFileWatcher : IDisposable
         await OnFilterChangedAsync(Path.Combine(_resourcePath, "filter.json"));
     }
 
-    private static void OnChanged(object sender, FileSystemEventArgs args)
+    private void OnChanged(object sender, FileSystemEventArgs args)
     {
         Task.Delay(100).GetAwaiter().GetResult();
         
@@ -50,7 +52,7 @@ public class ResourceFileWatcher : IDisposable
         try
         {
             await using var fileStream = new FileStream(fullPath, FileMode.Open, FileAccess.Read, FileShare.ReadWrite);
-            ResourceDataRepository.Properties = (await JsonSerializer.DeserializeAsync<IEnumerable<Property>>(fileStream, s_jsonSerializerOptions))!;
+            ResourceDataRepository.Schema = (await JsonSerializer.DeserializeAsync<Schema>(fileStream, s_jsonSerializerOptions))!;
             Console.WriteLine("Schema recarregado com sucesso.");
         }
         catch (Exception ex)
@@ -59,12 +61,13 @@ public class ResourceFileWatcher : IDisposable
         }
     }
     
-    private static async Task OnFilterChangedAsync(string fullPath)
+    private async Task OnFilterChangedAsync(string fullPath)
     {
         try
         {
             await using var fileStream = new FileStream(fullPath, FileMode.Open, FileAccess.Read, FileShare.ReadWrite);
             ResourceDataRepository.Filter = (await JsonSerializer.DeserializeAsync<FilterRequest>(fileStream, s_jsonSerializerOptions))!;
+            FilterChanged?.Invoke(null, null!);
             Console.WriteLine("Filter recarregado com sucesso.");
         }
         catch (Exception ex)

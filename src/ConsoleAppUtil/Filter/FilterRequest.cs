@@ -70,7 +70,8 @@ public class FilterRequest
             Operator = Operator,
             Property = Property,
             Values = Values ?? [],
-            Parameters = Parameters ?? []
+            Parameters = Parameters ?? [],
+            Conditions = new List<Filter>()
         };
     }
 }
